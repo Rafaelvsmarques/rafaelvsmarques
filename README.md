@@ -8,7 +8,7 @@
 
 Belo Horizonte, Minas Gerais · Brasil
 
-Profissional de TI com formação em Análise e Desenvolvimento de Sistemas e estudos em Gestão e Governança de TI. Tenho experiência em suporte técnico N1/N2, consultoria, ensino de informática e perícia judicial de informática.
+Profissional de TI graduado em Análise e Desenvolvimento de Sistemas, com pós-graduação em Gestão e Governança de TI em fase de conclusão. Tenho experiência em suporte técnico N1/N2, consultoria, ensino de informática e perícia judicial de informática.
 
 - Diagnóstico de problemas e atendimento de chamados.
 - Investigação de evidências digitais, integridade de arquivos, documentação técnica e rastreabilidade.
@@ -27,7 +27,7 @@ Atualmente estudo Inteligência Artificial pelo Curso em Vídeo e desenvolvo com
 
 **Information Technology | Applied AI learner | Full-Stack Development & Cybersecurity | Digital Forensics**
 
-IT professional with an educational background in Systems Analysis and Development and studies in IT Management and Governance. My background includes L1/L2 technical support, IT consulting, computer training and digital forensic examinations.
+IT professional with a degree in Systems Analysis and Development and postgraduate studies in IT Management and Governance nearing completion.. My background includes L1/L2 technical support, IT consulting, computer training and digital forensic examinations.
 
 - Troubleshooting, ticket handling and technical documentation.
 - Digital evidence analysis, file integrity verification and traceability.
@@ -56,3 +56,12 @@ Cada projeto inclui testes locais, documentação e declaração de uso de IA. S
 **Inventário completo | Full project index:** [20 projetos com commits, testes e CI verificados / 20 projects with verified commits, tests and CI](PORTFOLIO_PROGRESS.md).
 
 O índice inclui a documentação de aprendizagem, limitações e próximos passos. / The index includes learning documentation, limitations and next steps.
+
+## Estudos anteriores e modernizações | Legacy learning projects
+
+- [Projeto01](https://github.com/Rafaelvsmarques/Projeto01) — trilha web responsiva e semântica.
+- [HTML-e-CSS](https://github.com/Rafaelvsmarques/HTML-e-CSS) — exercícios preservados e laboratório acessível.
+- [Javascrpit](https://github.com/Rafaelvsmarques/Javascrpit) — painel de indicadores de Service Desk com testes JavaScript.
+- [CRUD PHP/MySQL: proposta de modernização](https://github.com/Rafaelvsmarques/CRUDemPHPeMysql/pull/1) — revisão em andamento, ainda não mesclada.
+
+[Repositórios de estudo e forks | Learning forks](STUDY_FORKS.md). Forks preservam a autoria original; não são projetos próprios.
