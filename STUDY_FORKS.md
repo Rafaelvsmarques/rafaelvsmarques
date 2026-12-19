@@ -22,3 +22,13 @@ Cópias de estudo importadas com a função fork do GitHub. Créditos, licenças
 | [juice-shop](https://github.com/Rafaelvsmarques/juice-shop) | [juice-shop/juice-shop](https://github.com/juice-shop/juice-shop) | MIT |
 
 Repositórios sem licença clara, duplicatas dos cursos HTML/CSS e JavaScript em contas secundárias e a página pessoal do professor ficaram de fora. O curso de IA segue como atividade de aprendizagem; não se afirma certificado nem conclusão.
+
+## Novos forks da rodada V4 — 19/12/2026
+
+| Fork | Origem / Upstream | Licença | Foco de estudo |
+|---|---|---|---|
+| [openai-agents-python](https://github.com/Rafaelvsmarques/openai-agents-python) | [openai/openai-agents-python](https://github.com/openai/openai-agents-python) | MIT | Ferramentas, handoffs, tracing e guardrails |
+| [crewAI](https://github.com/Rafaelvsmarques/crewAI) | [crewAIInc/crewAI](https://github.com/crewAIInc/crewAI) | MIT | Fluxos multiagente e coordenação |
+| [agent-framework](https://github.com/Rafaelvsmarques/agent-framework) | [microsoft/agent-framework](https://github.com/microsoft/agent-framework) | MIT | Orquestração de agentes e workflows |
+
+Origem e licença verificadas na interface GitHub; forks realizados, sem alegar autoria, execução integral ou uso de APIs pagas. / Verified origin and license labels; no claim of independent authorship or full testing.
