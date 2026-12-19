@@ -42,7 +42,7 @@ I have a degree in Systems Analysis and Development, with postgraduate studies i
 
 I am looking for junior opportunities in Brazil or with international teams. For technical support, I am looking for remote roles. Native Portuguese; intermediate English (level 1), in progress.
 
-My projects use synthetic data and documented AI assistance. They are learning prototypes, not commercial deployments. Earlier exercises and forks are preserved as learning history.
+My projects explore practical technical problems using synthetic data, tests and documented AI assistance. They are learning prototypes, not commercial deployments.
 
 ## Projetos publicados | Published projects
 
@@ -58,12 +58,10 @@ My projects use synthetic data and documented AI assistance. They are learning p
 | [InfraWatch](https://github.com/Rafaelvsmarques/infrawatch) | Disponibilidade, incidentes, métricas e observabilidade local / Service health, incidents and metrics |
 | [RestoreProof](https://github.com/Rafaelvsmarques/restoreproof) | Manifestos SHA-256, backup e restauração verificada / Backup and verified recovery |
 
-Cada projeto inclui testes locais, documentação e declaração de uso de IA. São protótipos educativos, não produtos implantados nem comprovação de autoria humana independente. / Each project includes local tests, documentation and AI disclosure; these are educational prototypes rather than production products or claims of independent authorship.
+Os projetos de estudo utilizam dados sintéticos e possuem documentação e testes. / Learning projects use synthetic data and include documentation and tests.
 
 
-**Inventário de projetos | Project index:** [20 protótipos da etapa inicial](PORTFOLIO_PROGRESS.md), 3 aplicações Full Stack adicionais e 14 aplicações web independentes no repositório do [portfólio](https://github.com/Rafaelvsmarques/rafaelvsmarques.github.io/tree/main/labs).
-
-O índice inclui a documentação de aprendizagem, limitações e próximos passos. / The index includes learning documentation, limitations and next steps.
+[Outros projetos e laboratórios](https://rafaelvsmarques.github.io/) · [More projects and labs](https://rafaelvsmarques.github.io/en.html)
 
 ## Laboratórios web | Interactive web labs
 
@@ -84,7 +82,6 @@ O índice inclui a documentação de aprendizagem, limitações e próximos pass
 | Capacity Planner | [Capacidade de atendimento](https://rafaelvsmarques.github.io/labs/capacity-planner/) | [Código](https://github.com/Rafaelvsmarques/rafaelvsmarques.github.io/tree/main/labs/capacity-planner) |
 | Change Risk Register | [Risco de mudanças](https://rafaelvsmarques.github.io/labs/change-risk-register/) | [Código](https://github.com/Rafaelvsmarques/rafaelvsmarques.github.io/tree/main/labs/change-risk-register) |
 
-O catálogo evolui conforme relevância profissional, qualidade técnica, testes e aprendizado, sem meta numérica. Projetos próprios, exercícios antigos e forks são apresentados separadamente. / The portfolio evolves based on demonstrated quality, career relevance and learning rather than a numerical target. [Evolução V6](https://github.com/Rafaelvsmarques/rafaelvsmarques.github.io/blob/main/EVOLUCAO_V6.md). [Auditoria V5](https://github.com/Rafaelvsmarques/rafaelvsmarques.github.io/blob/main/AUDITORIA_V5.md) · [Progresso V4](https://github.com/Rafaelvsmarques/rafaelvsmarques.github.io/blob/main/PORTFOLIO_V4.md) · [Radar de 115 candidatos open source](https://github.com/Rafaelvsmarques/rafaelvsmarques.github.io/blob/main/OPEN_SOURCE_RADAR.md).
 
 ## Aplicações Full Stack | Local full-stack applications
 
@@ -98,7 +95,6 @@ FastAPI, interface web e testes locais. Back-ends executáveis localmente; não 
 
 ## Cursos e capacitações | Courses and training
 
-27 nomes distintos consolidados a partir dos 28 registros de certificação do LinkedIn e arquivos profissionais. Nomes padronizados; um registro com título duplicado. / 27 distinct course names from the profile and professional records.
 
 - Fundamentos da IA generativa
 - Benefícios da Computação em Nuvem
@@ -137,4 +133,4 @@ Inteligência Artificial, módulo 1 (em andamento).
 - [Javascrpit](https://github.com/Rafaelvsmarques/Javascrpit) — painel de indicadores de Service Desk com testes JavaScript. [Demonstração](https://rafaelvsmarques.github.io/historico/service-desk/).
 - [CRUD PHP/MySQL: proposta de modernização](https://github.com/Rafaelvsmarques/CRUDemPHPeMysql/pull/1) — revisão em andamento, ainda não mesclada.
 
-[Repositórios de estudo e forks | Learning forks](STUDY_FORKS.md). Forks preservam a autoria original; não são projetos próprios.
+Os forks são estudos de código aberto e mantêm os créditos originais. / Forks are open-source learning references and retain their original credits.
