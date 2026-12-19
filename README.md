@@ -48,3 +48,7 @@ Open to **fully remote technical support** and related IT opportunities. My port
 
 Cada projeto inclui testes locais, documentação e declaração de uso de IA. São protótipos educativos, não produtos implantados nem comprovação de autoria humana independente. / Each project includes local tests, documentation and AI disclosure; these are educational prototypes rather than production products or claims of independent authorship.
 
+
+**Inventário completo | Full project index:** [20 projetos com commits, testes e CI verificados / 20 projects with verified commits, tests and CI](PORTFOLIO_PROGRESS.md).
+
+O índice inclui a documentação de aprendizagem, limitações e próximos passos. / The index includes learning documentation, limitations and next steps.
