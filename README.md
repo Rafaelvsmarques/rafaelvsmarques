@@ -17,7 +17,7 @@ Profissional de TI graduado em Análise e Desenvolvimento de Sistemas, com pós-
 
 Busco oportunidades de **suporte técnico exclusivamente remoto** e funções compatíveis em TI, automação, integração, análise de sistemas, segurança e IA aplicada.
 
-Atualmente estudo Inteligência Artificial pelo Curso em Vídeo e desenvolvo competências em aplicações web, IA e segurança. Os projetos abaixo utilizam dados sintéticos e validações reproduzíveis. Os exercícios e forks anteriores permanecem como registro de estudos.
+Atualmente estudo Inteligência Artificial (módulo 1 em andamento) e desenvolvo competências em aplicações web, IA e segurança. Os projetos abaixo utilizam dados sintéticos e validações reproduzíveis. Os exercícios e forks anteriores permanecem como registro de estudos.
 
 [LinkedIn](https://www.linkedin.com/in/rafaelvsmarques33/)
 
@@ -27,7 +27,7 @@ Atualmente estudo Inteligência Artificial pelo Curso em Vídeo e desenvolvo com
 
 **Information Technology | Applied AI learner | Full-Stack Development & Cybersecurity | Digital Forensics**
 
-IT professional with a degree in Systems Analysis and Development and postgraduate studies in IT Management and Governance nearing completion.. My background includes L1/L2 technical support, IT consulting, computer training and digital forensic examinations.
+IT professional with a degree in Systems Analysis and Development and postgraduate studies in IT Management and Governance nearing completion. My background includes L1/L2 technical support, IT consulting, computer training and digital forensic examinations.
 
 - Troubleshooting, ticket handling and technical documentation.
 - Digital evidence analysis, file integrity verification and traceability.
@@ -53,9 +53,34 @@ Open to **fully remote technical support** and related IT opportunities. My port
 Cada projeto inclui testes locais, documentação e declaração de uso de IA. São protótipos educativos, não produtos implantados nem comprovação de autoria humana independente. / Each project includes local tests, documentation and AI disclosure; these are educational prototypes rather than production products or claims of independent authorship.
 
 
-**Inventário completo | Full project index:** [20 projetos com commits, testes e CI verificados / 20 projects with verified commits, tests and CI](PORTFOLIO_PROGRESS.md).
+**Inventário de projetos | Project index:** [20 protótipos em repositórios independentes](PORTFOLIO_PROGRESS.md) + 4 aplicações web independentes no repositório do [portfólio](https://github.com/Rafaelvsmarques/rafaelvsmarques.github.io/tree/main/labs).
 
 O índice inclui a documentação de aprendizagem, limitações e próximos passos. / The index includes learning documentation, limitations and next steps.
+
+## Laboratórios web | Interactive web labs
+
+| Aplicação / App | Demonstração / Demo | Código e testes / Source |
+| --- | --- | --- |
+| Workflow DAG Lab | [Planejamento de dependências](https://rafaelvsmarques.github.io/labs/workflow-dag-lab/) | [Código](https://github.com/Rafaelvsmarques/rafaelvsmarques.github.io/tree/main/labs/workflow-dag-lab) |
+| Access Review Desk | [Revisão de permissões fictícias](https://rafaelvsmarques.github.io/labs/access-review-desk/) | [Código](https://github.com/Rafaelvsmarques/rafaelvsmarques.github.io/tree/main/labs/access-review-desk) |
+| SLO Budget | [Simulador de orçamento de erros](https://rafaelvsmarques.github.io/labs/slo-budget/) | [Código](https://github.com/Rafaelvsmarques/rafaelvsmarques.github.io/tree/main/labs/slo-budget) |
+| Data Quality Studio | [Validador de registros](https://rafaelvsmarques.github.io/labs/data-quality-studio/) | [Código](https://github.com/Rafaelvsmarques/rafaelvsmarques.github.io/tree/main/labs/data-quality-studio) |
+
+24 projetos próprios distintos no catálogo: 20 em repositórios independentes e 4 aplicações web neste ciclo. / 24 distinct educational projects; forks excluded. [Progresso V4](https://github.com/Rafaelvsmarques/rafaelvsmarques.github.io/blob/main/PORTFOLIO_V4.md) · [Radar de 115 candidatos open source](https://github.com/Rafaelvsmarques/rafaelvsmarques.github.io/blob/main/OPEN_SOURCE_RADAR.md).
+
+## Cursos e capacitações | Courses and training
+
+- Fundamentos da IA generativa
+- Git e GitHub
+- A Era da IA: Machine Learning, LLMs, IA Generativa e Agentes
+- O que são IAs Generativas
+- Identidade, Acesso e Segurança
+- Formação em Perícia Digital - Computação Forense
+- Formação de Peritos Judiciais
+- Assistentes Técnicos Judiciais
+- O Passo a Passo da Perícia Judicial
+
+Inteligência Artificial, módulo 1 (em andamento). Nomes registrados nos arquivos profissionais; atualização integral do perfil ainda não confirmada.
 
 ## Estudos anteriores e modernizações | Legacy learning projects
 
