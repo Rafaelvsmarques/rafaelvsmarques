@@ -32,3 +32,14 @@ Repositórios sem licença clara, duplicatas dos cursos HTML/CSS e JavaScript em
 | [agent-framework](https://github.com/Rafaelvsmarques/agent-framework) | [microsoft/agent-framework](https://github.com/microsoft/agent-framework) | MIT | Orquestração de agentes e workflows |
 
 Origem e licença verificadas na interface GitHub; forks realizados, sem alegar autoria, execução integral ou uso de APIs pagas. / Verified origin and license labels; no claim of independent authorship or full testing.
+
+## Forks adicionais — orquestração e qualidade
+
+| Fork | Origem / Upstream | Licença | Foco de estudo |
+|---|---|---|---|
+| [temporal](https://github.com/Rafaelvsmarques/temporal) | [temporalio/temporal](https://github.com/temporalio/temporal) | MIT | Execução durável, recuperação e workflows |
+| [playwright](https://github.com/Rafaelvsmarques/playwright) | [microsoft/playwright](https://github.com/microsoft/playwright) | Apache-2.0 | Testes de interface, acessibilidade e automação de navegador |
+
+Ambos os vínculos de fork foram conferidos na interface do GitHub. Mantêm a autoria e as licenças upstream. Não foram contabilizados na meta dos 80 projetos próprios.
+
+Referência de aprendizagem: [Curso em Vídeo](https://www.cursoemvideo.com/), curso de Inteligência Artificial Módulo 1 em andamento. Não foi encontrado um repositório oficial específico do curso de IA nas buscas realizadas; a página oficial do professor permanece fonte de estudo. AutoGen original foi arquivado em novembro de 2026; priorizar o Microsoft Agent Framework já incluído acima.
