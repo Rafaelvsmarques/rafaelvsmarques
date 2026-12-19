@@ -1,48 +1,44 @@
-# Rafael Vitor Silva Marques
+# Olá, eu sou Rafael Marques 👋
 
-[![Portfólio profissional de Rafael Marques](https://raw.githubusercontent.com/Rafaelvsmarques/rafaelvsmarques.github.io/main/assets/logo.webp)](https://rafaelvsmarques.github.io/)
+<img src="https://raw.githubusercontent.com/Rafaelvsmarques/rafaelvsmarques.github.io/main/assets/rafael.webp" width="112" align="right" alt="Foto de Rafael Marques" />
 
-**[Portfólio profissional | Professional portfolio](https://rafaelvsmarques.github.io/)** · [Currículo público (PDF)](https://rafaelvsmarques.github.io/assets/Curriculo_Publico_Rafael_Marques.pdf) · [English website](https://rafaelvsmarques.github.io/en.html)
+**IA aplicada e automação · Analista de TI · Computação Forense**
 
-**Tecnologia da Informação | IA aplicada | Full Stack e Cibersegurança em desenvolvimento | Computação Forense**
+Belo Horizonte, MG · Brasil
 
-Belo Horizonte, Minas Gerais · Brasil
+Sou graduado em Análise e Desenvolvimento de Sistemas, com estudos de pós-graduação em Gestão e Governança de TI. Minha experiência passa por suporte N1/N2, infraestrutura, consultoria, ensino de informática e perícia judicial. Hoje direciono minha carreira para IA aplicada, automação e desenvolvimento de software.
 
-Profissional de TI graduado em Análise e Desenvolvimento de Sistemas, com pós-graduação em Gestão e Governança de TI em fase de conclusão. Tenho experiência em suporte técnico N1/N2, consultoria, ensino de informática e perícia judicial de informática.
+Estou aprendendo e praticando Python, APIs e React em projetos educacionais. Tenho interesse em oportunidades júnior no Brasil e em equipes internacionais. Para suporte técnico, busco vagas remotas.
 
-- Diagnóstico de problemas e atendimento de chamados.
-- Investigação de evidências digitais, integridade de arquivos, documentação técnica e rastreabilidade.
-- Uso aplicado de Python para análise de dados e hashing; consultas SQLite para investigação.
-- Interesse em infraestrutura, automação, integrações, segurança defensiva e inteligência artificial aplicada em nível de aprendizagem.
+[**Portfólio interativo**](https://rafaelvsmarques.github.io/) · [LinkedIn](https://www.linkedin.com/in/rafaelvsmarques33/) · [Currículo público (PDF)](https://rafaelvsmarques.github.io/assets/Curriculo_Publico_Rafael_Marques.pdf) · [English portfolio](https://rafaelvsmarques.github.io/en.html)
 
-Busco oportunidades de **suporte técnico exclusivamente remoto** e funções compatíveis em TI, automação, integração, análise de sistemas, segurança e IA aplicada.
+## Competências e aprendizado | Skills & learning
 
-Atualmente estudo Inteligência Artificial (módulo 1 em andamento) e desenvolvo competências em aplicações web, IA e segurança. Os projetos abaixo utilizam dados sintéticos e validações reproduzíveis. Os exercícios e forks anteriores permanecem como registro de estudos.
+| Área / Area | Experiência ou estudo / Experience or study |
+| --- | --- |
+| Experiência técnica / IT background | N1/N2, Windows/Linux, infraestrutura, atendimento, documentação, PJe, eproc, SEI, perícia digital |
+| Programação e ferramentas / Programming & tools | Python, SQLite, Git/GitHub, SHA-256, FFmpeg, Poppler, Guymager, Autopsy |
+| Front-end (estudos / learning) | HTML, CSS, JavaScript, TypeScript, React, acessibilidade / accessibility |
+| Back-end e automação (estudos / learning) | REST, FastAPI, Node.js, PostgreSQL, Docker, CI |
+| IA (estudos / learning) | IA generativa / generative AI, LLMs, prompt engineering, RAG, recuperação de informação / information retrieval |
 
-[LinkedIn](https://www.linkedin.com/in/rafaelvsmarques33/)
+Curso de IA, módulo 1, em andamento. Português nativo; inglês intermediário 1, em desenvolvimento.
 
----
+## About me
 
-## English
+I have a degree in Systems Analysis and Development, with postgraduate studies in IT Management and Governance. My background includes L1/L2 support, infrastructure, consulting, IT training and digital forensics for court cases. I am now focusing on applied AI, automation and software development through educational projects using Python, APIs and React.
 
-**Information Technology | Applied AI learner | Full-Stack Development & Cybersecurity | Digital Forensics**
+I am looking for junior opportunities in Brazil or with international teams. For technical support, I am looking for remote roles. Native Portuguese; intermediate English (level 1), in progress.
 
-IT professional with a degree in Systems Analysis and Development and postgraduate studies in IT Management and Governance nearing completion. My background includes L1/L2 technical support, IT consulting, computer training and digital forensic examinations.
-
-- Troubleshooting, ticket handling and technical documentation.
-- Digital evidence analysis, file integrity verification and traceability.
-- Practical Python scripting for analysis and hashing; SQLite queries for investigation.
-- Currently developing skills in infrastructure, automation, APIs, defensive security and applied AI.
-
-Open to **fully remote technical support** and related IT opportunities. My portfolio focuses on reproducible, AI-assisted learning projects with synthetic data and documented limitations; previous exercises and forks remain part of my learning history.
-
-[LinkedIn](https://www.linkedin.com/in/rafaelvsmarques33/)
-
+My projects use synthetic data and documented AI assistance. They are learning prototypes, not commercial deployments. Earlier exercises and forks are preserved as learning history.
 
 ## Projetos publicados | Published projects
 
 | Projeto / Project | O que demonstra / What it demonstrates |
 | --- | --- |
+| [Grounded KB](https://github.com/Rafaelvsmarques/grounded-kb) | Recuperação lexical BM25/TF-IDF com fontes / Lexical retrieval with explicit sources |
+| [Agent Guardrails](https://github.com/Rafaelvsmarques/agent-guardrails) | Validação de ferramentas simuladas e revisão humana / Simulated tool validation and human review |
+| [Retrieval Eval Bench](https://github.com/Rafaelvsmarques/retrieval-eval-bench) | Avaliação de recuperação para estudos de RAG / Retrieval evaluation for RAG experiments |
 | [API Incident Lab](https://github.com/Rafaelvsmarques/api-incident-lab) | Diagnóstico HTTP, autenticação de laboratório, timeouts, retentativas e logs / HTTP troubleshooting, retries and logs |
 | [SupportOps AI](https://github.com/Rafaelvsmarques/supportops-ai) | Triagem de chamados, recuperação lexical com fontes, SLA e revisão humana / Ticket triage, source-grounded retrieval and SLA |
 | [Evidence Ledger](https://github.com/Rafaelvsmarques/evidence-ledger) | Integridade SHA-256, cadeia de custódia e auditoria sintética / Integrity, custody and audit |
