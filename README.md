@@ -53,7 +53,7 @@ Open to **fully remote technical support** and related IT opportunities. My port
 Cada projeto inclui testes locais, documentação e declaração de uso de IA. São protótipos educativos, não produtos implantados nem comprovação de autoria humana independente. / Each project includes local tests, documentation and AI disclosure; these are educational prototypes rather than production products or claims of independent authorship.
 
 
-**Inventário de projetos | Project index:** [20 protótipos da etapa inicial](PORTFOLIO_PROGRESS.md), 3 aplicações Full Stack adicionais e 11 aplicações web independentes no repositório do [portfólio](https://github.com/Rafaelvsmarques/rafaelvsmarques.github.io/tree/main/labs).
+**Inventário de projetos | Project index:** [20 protótipos da etapa inicial](PORTFOLIO_PROGRESS.md), 3 aplicações Full Stack adicionais e 14 aplicações web independentes no repositório do [portfólio](https://github.com/Rafaelvsmarques/rafaelvsmarques.github.io/tree/main/labs).
 
 O índice inclui a documentação de aprendizagem, limitações e próximos passos. / The index includes learning documentation, limitations and next steps.
 
@@ -72,8 +72,11 @@ O índice inclui a documentação de aprendizagem, limitações e próximos pass
 | Model Router Lab | [Seleção de modelos simulados](https://rafaelvsmarques.github.io/labs/model-router-lab/) | [Código](https://github.com/Rafaelvsmarques/rafaelvsmarques.github.io/tree/main/labs/model-router-lab) |
 | Prompt Contract Lab | [Regressão de respostas](https://rafaelvsmarques.github.io/labs/prompt-contract-lab/) | [Código](https://github.com/Rafaelvsmarques/rafaelvsmarques.github.io/tree/main/labs/prompt-contract-lab) |
 | RAG Chunk Planner | [Planejamento de segmentos](https://rafaelvsmarques.github.io/labs/rag-chunk-planner/) | [Código](https://github.com/Rafaelvsmarques/rafaelvsmarques.github.io/tree/main/labs/rag-chunk-planner) |
+| Dependency Review Desk | [Versões e licenças fictícias](https://rafaelvsmarques.github.io/labs/dependency-review-desk/) | [Código](https://github.com/Rafaelvsmarques/rafaelvsmarques.github.io/tree/main/labs/dependency-review-desk) |
+| Capacity Planner | [Capacidade de atendimento](https://rafaelvsmarques.github.io/labs/capacity-planner/) | [Código](https://github.com/Rafaelvsmarques/rafaelvsmarques.github.io/tree/main/labs/capacity-planner) |
+| Change Risk Register | [Risco de mudanças](https://rafaelvsmarques.github.io/labs/change-risk-register/) | [Código](https://github.com/Rafaelvsmarques/rafaelvsmarques.github.io/tree/main/labs/change-risk-register) |
 
-34 projetos próprios distintos no catálogo: 23 em repositórios independentes e 11 aplicações web independentes. / 34 distinct educational projects; forks excluded. [Progresso V4](https://github.com/Rafaelvsmarques/rafaelvsmarques.github.io/blob/main/PORTFOLIO_V4.md) · [Radar de 115 candidatos open source](https://github.com/Rafaelvsmarques/rafaelvsmarques.github.io/blob/main/OPEN_SOURCE_RADAR.md).
+37 projetos próprios distintos no catálogo: 23 em repositórios independentes e 14 aplicações web independentes. Meta: 83. / 37 distinct educational projects; forks excluded. Goal: 83. [Auditoria V5](https://github.com/Rafaelvsmarques/rafaelvsmarques.github.io/blob/main/AUDITORIA_V5.md) · [Progresso V4](https://github.com/Rafaelvsmarques/rafaelvsmarques.github.io/blob/main/PORTFOLIO_V4.md) · [Radar de 115 candidatos open source](https://github.com/Rafaelvsmarques/rafaelvsmarques.github.io/blob/main/OPEN_SOURCE_RADAR.md).
 
 ## Aplicações Full Stack | Local full-stack applications
 
@@ -121,9 +124,9 @@ Inteligência Artificial, módulo 1 (em andamento).
 
 ## Estudos anteriores e modernizações | Legacy learning projects
 
-- [Projeto01](https://github.com/Rafaelvsmarques/Projeto01) — trilha web responsiva e semântica.
-- [HTML-e-CSS](https://github.com/Rafaelvsmarques/HTML-e-CSS) — exercícios preservados e laboratório acessível.
-- [Javascrpit](https://github.com/Rafaelvsmarques/Javascrpit) — painel de indicadores de Service Desk com testes JavaScript.
+- [Projeto01](https://github.com/Rafaelvsmarques/Projeto01) — trilha web responsiva e semântica. [Demonstração](https://rafaelvsmarques.github.io/historico/trilha-web/).
+- [HTML-e-CSS](https://github.com/Rafaelvsmarques/HTML-e-CSS) — exercícios preservados e laboratório acessível. [Demonstração](https://rafaelvsmarques.github.io/historico/interface-acessivel/).
+- [Javascrpit](https://github.com/Rafaelvsmarques/Javascrpit) — painel de indicadores de Service Desk com testes JavaScript. [Demonstração](https://rafaelvsmarques.github.io/historico/service-desk/).
 - [CRUD PHP/MySQL: proposta de modernização](https://github.com/Rafaelvsmarques/CRUDemPHPeMysql/pull/1) — revisão em andamento, ainda não mesclada.
 
 [Repositórios de estudo e forks | Learning forks](STUDY_FORKS.md). Forks preservam a autoria original; não são projetos próprios.
