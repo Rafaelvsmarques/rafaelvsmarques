@@ -70,17 +70,37 @@ O índice inclui a documentação de aprendizagem, limitações e próximos pass
 
 ## Cursos e capacitações | Courses and training
 
+27 nomes distintos consolidados a partir dos 28 registros de certificação do LinkedIn e arquivos profissionais. Nomes padronizados; um registro com título duplicado. / 27 distinct course names from the profile and professional records.
+
 - Fundamentos da IA generativa
-- Git e GitHub
+- Benefícios da Computação em Nuvem
+- Identidade, Acesso e Segurança
+- Conceitos fundamentais de IA
+- Fundamentos de Modelos de Linguagem de Grande Escala
+- Escrevendo Prompts Eficazes
+- Introdução à Engenharia de Prompts
+- Criando Máquinas Virtuais no Azure
 - A Era da IA: Machine Learning, LLMs, IA Generativa e Agentes
 - O que são IAs Generativas
-- Identidade, Acesso e Segurança
-- Formação em Perícia Digital - Computação Forense
+- Técnicas de Engenharia de Prompts
+- Algoritmos de Aprendizado de Máquina
 - Formação de Peritos Judiciais
-- Assistentes Técnicos Judiciais
 - O Passo a Passo da Perícia Judicial
+- Formação em Perícia Digital — Computação Forense
+- Assistentes Técnicos Judiciais
+- Marketing Digital
+- Desafios de Projetos: Crie um Portfólio Vencedor
+- Versionamento de Código com Git e GitHub
+- Entendendo Conceitos de Blockchain
+- Entendendo Conceitos de Web3
+- Introdução à Experiência Blockchain e Web3
+- Git e GitHub
+- JavaScript e suas Frameworks
+- HTML5 e CSS3
+- Redes de Computadores e Cabeamento Estruturado
+- Montagem e Manutenção de Computadores e Redes
 
-Inteligência Artificial, módulo 1 (em andamento). Nomes registrados nos arquivos profissionais; atualização integral do perfil ainda não confirmada.
+Inteligência Artificial, módulo 1 (em andamento).
 
 ## Estudos anteriores e modernizações | Legacy learning projects
 
