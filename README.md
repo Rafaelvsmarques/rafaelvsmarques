@@ -12,6 +12,18 @@ Utilizo Python e SQLite em atividades técnicas de análise e desenvolvo projeto
 
 [**Portfólio interativo**](https://rafaelvsmarques.github.io/) · [LinkedIn](https://www.linkedin.com/in/rafaelvsmarques33/) · [Currículo público (PDF)](https://rafaelvsmarques.github.io/assets/Curriculo_Publico_Rafael_Marques.pdf) · [English portfolio](https://rafaelvsmarques.github.io/en.html)
 
+## Explore primeiro | Start here
+
+[![Tecnologias de análise técnica, front-end, IA e integração em estudo](branding/stack.svg)](https://rafaelvsmarques.github.io/#competencias)
+
+| Projeto / Project | Experimente / Explore |
+| --- | --- |
+| 🤖 **IA aplicada ao suporte / Applied AI for IT support** | [SupportOps AI](https://github.com/Rafaelvsmarques/supportops-ai) — triagem, recuperação com fontes e SLA |
+| 🔎 **IA confiável / Responsible AI** | [Grounded KB](https://github.com/Rafaelvsmarques/grounded-kb) · [Retrieval Eval Bench](https://github.com/Rafaelvsmarques/retrieval-eval-bench) |
+| 🛡️ **Automação com controle / Guardrails** | [Agent Guardrails](https://github.com/Rafaelvsmarques/agent-guardrails) — validação e revisão humana |
+| 🧰 **Integrações e diagnóstico / API troubleshooting** | [API Incident Lab](https://github.com/Rafaelvsmarques/api-incident-lab) — HTTP, REST, SQL e retentativas |
+| 💻 **Front-end / Interactive portfolio** | [Portfólio React](https://rafaelvsmarques.github.io/) · [Código](https://github.com/Rafaelvsmarques/rafaelvsmarques.github.io) |
+
 ## Competências e aprendizado | Skills & learning
 
 | Área / Area | Experiência ou estudo / Experience or study |
