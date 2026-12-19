@@ -8,7 +8,7 @@ Belo Horizonte, MG · Brasil
 
 Sou graduado em Análise e Desenvolvimento de Sistemas, com estudos de pós-graduação em Gestão e Governança de TI. Minha experiência passa por suporte N1/N2, infraestrutura, consultoria, ensino de informática e perícia judicial. Hoje direciono minha carreira para IA aplicada, automação e desenvolvimento de software.
 
-Estou aprendendo e praticando Python, APIs e React em projetos educacionais. Tenho interesse em oportunidades júnior no Brasil e em equipes internacionais. Para suporte técnico, busco vagas remotas.
+Utilizo Python e SQLite em atividades técnicas de análise e desenvolvo projetos educacionais para aprofundar APIs, React, automação e engenharia de software. Tenho interesse em oportunidades júnior no Brasil e em equipes internacionais. Para suporte técnico, busco vagas remotas.
 
 [**Portfólio interativo**](https://rafaelvsmarques.github.io/) · [LinkedIn](https://www.linkedin.com/in/rafaelvsmarques33/) · [Currículo público (PDF)](https://rafaelvsmarques.github.io/assets/Curriculo_Publico_Rafael_Marques.pdf) · [English portfolio](https://rafaelvsmarques.github.io/en.html)
 
@@ -39,7 +39,7 @@ My projects use synthetic data and documented AI assistance. They are learning p
 | [Grounded KB](https://github.com/Rafaelvsmarques/grounded-kb) | Recuperação lexical BM25/TF-IDF com fontes / Lexical retrieval with explicit sources |
 | [Agent Guardrails](https://github.com/Rafaelvsmarques/agent-guardrails) | Validação de ferramentas simuladas e revisão humana / Simulated tool validation and human review |
 | [Retrieval Eval Bench](https://github.com/Rafaelvsmarques/retrieval-eval-bench) | Avaliação de recuperação para estudos de RAG / Retrieval evaluation for RAG experiments |
-| [API Incident Lab](https://github.com/Rafaelvsmarques/api-incident-lab) | Diagnóstico HTTP, autenticação de laboratório, timeouts, retentativas e logs / HTTP troubleshooting, retries and logs |
+| [API Incident Lab](https://github.com/Rafaelvsmarques/api-incident-lab) | Diagnóstico HTTP, coleção REST, correlação SQL de chamados e logs, retentativas e escalonamento / HTTP diagnostics, REST collection, SQL log correlation and escalation |
 | [SupportOps AI](https://github.com/Rafaelvsmarques/supportops-ai) | Triagem de chamados, recuperação lexical com fontes, SLA e revisão humana / Ticket triage, source-grounded retrieval and SLA |
 | [Evidence Ledger](https://github.com/Rafaelvsmarques/evidence-ledger) | Integridade SHA-256, cadeia de custódia e auditoria sintética / Integrity, custody and audit |
 | [DocFlow](https://github.com/Rafaelvsmarques/docflow) | Extração de documentos, OCR opcional e validação humana / Document extraction, optional OCR and human review |
@@ -72,7 +72,7 @@ O índice inclui a documentação de aprendizagem, limitações e próximos pass
 | Capacity Planner | [Capacidade de atendimento](https://rafaelvsmarques.github.io/labs/capacity-planner/) | [Código](https://github.com/Rafaelvsmarques/rafaelvsmarques.github.io/tree/main/labs/capacity-planner) |
 | Change Risk Register | [Risco de mudanças](https://rafaelvsmarques.github.io/labs/change-risk-register/) | [Código](https://github.com/Rafaelvsmarques/rafaelvsmarques.github.io/tree/main/labs/change-risk-register) |
 
-37 projetos próprios distintos no catálogo: 23 em repositórios independentes e 14 aplicações web independentes. Meta: 83. / 37 distinct educational projects; forks excluded. Goal: 83. [Auditoria V5](https://github.com/Rafaelvsmarques/rafaelvsmarques.github.io/blob/main/AUDITORIA_V5.md) · [Progresso V4](https://github.com/Rafaelvsmarques/rafaelvsmarques.github.io/blob/main/PORTFOLIO_V4.md) · [Radar de 115 candidatos open source](https://github.com/Rafaelvsmarques/rafaelvsmarques.github.io/blob/main/OPEN_SOURCE_RADAR.md).
+O catálogo evolui conforme relevância profissional, qualidade técnica, testes e aprendizado, sem meta numérica. Projetos próprios, exercícios antigos e forks são apresentados separadamente. / The portfolio evolves based on demonstrated quality, career relevance and learning rather than a numerical target. [Evolução V6](https://github.com/Rafaelvsmarques/rafaelvsmarques.github.io/blob/main/EVOLUCAO_V6.md). [Auditoria V5](https://github.com/Rafaelvsmarques/rafaelvsmarques.github.io/blob/main/AUDITORIA_V5.md) · [Progresso V4](https://github.com/Rafaelvsmarques/rafaelvsmarques.github.io/blob/main/PORTFOLIO_V4.md) · [Radar de 115 candidatos open source](https://github.com/Rafaelvsmarques/rafaelvsmarques.github.io/blob/main/OPEN_SOURCE_RADAR.md).
 
 ## Aplicações Full Stack | Local full-stack applications
 
