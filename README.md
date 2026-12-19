@@ -1,10 +1,14 @@
 # Rafael Vitor Silva Marques
 
-**Suporte técnico e automação de TI | Computação forense | IA aplicada em desenvolvimento**
+[![Portfólio profissional de Rafael Marques](https://raw.githubusercontent.com/Rafaelvsmarques/rafaelvsmarques.github.io/main/assets/logo.webp)](https://rafaelvsmarques.github.io/)
+
+**[Portfólio profissional | Professional portfolio](https://rafaelvsmarques.github.io/)** · [Currículo público (PDF)](https://rafaelvsmarques.github.io/assets/Curriculo_Publico_Rafael_Marques.pdf) · [English website](https://rafaelvsmarques.github.io/en.html)
+
+**Tecnologia da Informação | IA aplicada | Full Stack e Cibersegurança em desenvolvimento | Computação Forense**
 
 Belo Horizonte, Minas Gerais · Brasil
 
-Profissional de TI graduado em Análise e Desenvolvimento de Sistemas, com disciplinas concluídas em Gestão e Governança de TI. Tenho experiência em suporte técnico N1/N2, consultoria, ensino de informática e perícia judicial de informática.
+Profissional de TI com formação em Análise e Desenvolvimento de Sistemas e estudos em Gestão e Governança de TI. Tenho experiência em suporte técnico N1/N2, consultoria, ensino de informática e perícia judicial de informática.
 
 - Diagnóstico de problemas e atendimento de chamados.
 - Investigação de evidências digitais, integridade de arquivos, documentação técnica e rastreabilidade.
@@ -13,7 +17,7 @@ Profissional de TI graduado em Análise e Desenvolvimento de Sistemas, com disci
 
 Busco oportunidades de **suporte técnico exclusivamente remoto** e funções compatíveis em TI, automação, integração, análise de sistemas, segurança e IA aplicada.
 
-Os projetos abaixo utilizam dados sintéticos e validações reproduzíveis. Os exercícios e forks anteriores permanecem como registro de estudos.
+Atualmente estudo Inteligência Artificial pelo Curso em Vídeo e desenvolvo competências em aplicações web, IA e segurança. Os projetos abaixo utilizam dados sintéticos e validações reproduzíveis. Os exercícios e forks anteriores permanecem como registro de estudos.
 
 [LinkedIn](https://www.linkedin.com/in/rafaelvsmarques33/)
 
@@ -21,9 +25,9 @@ Os projetos abaixo utilizam dados sintéticos e validações reproduzíveis. Os 
 
 ## English
 
-**IT Support & Automation | Digital Forensics | Applied AI learner**
+**Information Technology | Applied AI learner | Full-Stack Development & Cybersecurity | Digital Forensics**
 
-IT professional with a degree in Systems Analysis and Development and completed coursework in IT Management and Governance. My background includes L1/L2 technical support, IT consulting, computer training and digital forensic examinations.
+IT professional with an educational background in Systems Analysis and Development and studies in IT Management and Governance. My background includes L1/L2 technical support, IT consulting, computer training and digital forensic examinations.
 
 - Troubleshooting, ticket handling and technical documentation.
 - Digital evidence analysis, file integrity verification and traceability.
