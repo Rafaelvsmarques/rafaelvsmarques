@@ -53,7 +53,7 @@ Open to **fully remote technical support** and related IT opportunities. My port
 Cada projeto inclui testes locais, documentação e declaração de uso de IA. São protótipos educativos, não produtos implantados nem comprovação de autoria humana independente. / Each project includes local tests, documentation and AI disclosure; these are educational prototypes rather than production products or claims of independent authorship.
 
 
-**Inventário de projetos | Project index:** [20 protótipos em repositórios independentes](PORTFOLIO_PROGRESS.md) + 4 aplicações web independentes no repositório do [portfólio](https://github.com/Rafaelvsmarques/rafaelvsmarques.github.io/tree/main/labs).
+**Inventário de projetos | Project index:** [20 protótipos da etapa inicial](PORTFOLIO_PROGRESS.md), 3 aplicações Full Stack adicionais e 8 aplicações web independentes no repositório do [portfólio](https://github.com/Rafaelvsmarques/rafaelvsmarques.github.io/tree/main/labs).
 
 O índice inclui a documentação de aprendizagem, limitações e próximos passos. / The index includes learning documentation, limitations and next steps.
 
@@ -65,8 +65,22 @@ O índice inclui a documentação de aprendizagem, limitações e próximos pass
 | Access Review Desk | [Revisão de permissões fictícias](https://rafaelvsmarques.github.io/labs/access-review-desk/) | [Código](https://github.com/Rafaelvsmarques/rafaelvsmarques.github.io/tree/main/labs/access-review-desk) |
 | SLO Budget | [Simulador de orçamento de erros](https://rafaelvsmarques.github.io/labs/slo-budget/) | [Código](https://github.com/Rafaelvsmarques/rafaelvsmarques.github.io/tree/main/labs/slo-budget) |
 | Data Quality Studio | [Validador de registros](https://rafaelvsmarques.github.io/labs/data-quality-studio/) | [Código](https://github.com/Rafaelvsmarques/rafaelvsmarques.github.io/tree/main/labs/data-quality-studio) |
+| Subnet Plan | [Planejamento IPv4](https://rafaelvsmarques.github.io/labs/subnet-plan/) | [Código](https://github.com/Rafaelvsmarques/rafaelvsmarques.github.io/tree/main/labs/subnet-plan) |
+| CSV Release Guard | [Exportação validada](https://rafaelvsmarques.github.io/labs/csv-release-guard/) | [Código](https://github.com/Rafaelvsmarques/rafaelvsmarques.github.io/tree/main/labs/csv-release-guard) |
+| Retention Calendar | [Retenção fictícia e revisão](https://rafaelvsmarques.github.io/labs/retention-calendar/) | [Código](https://github.com/Rafaelvsmarques/rafaelvsmarques.github.io/tree/main/labs/retention-calendar) |
+| Accessible Service Form | [Validação de formulário](https://rafaelvsmarques.github.io/labs/accessible-service-form/) | [Código](https://github.com/Rafaelvsmarques/rafaelvsmarques.github.io/tree/main/labs/accessible-service-form) |
 
-24 projetos próprios distintos no catálogo: 20 em repositórios independentes e 4 aplicações web neste ciclo. / 24 distinct educational projects; forks excluded. [Progresso V4](https://github.com/Rafaelvsmarques/rafaelvsmarques.github.io/blob/main/PORTFOLIO_V4.md) · [Radar de 115 candidatos open source](https://github.com/Rafaelvsmarques/rafaelvsmarques.github.io/blob/main/OPEN_SOURCE_RADAR.md).
+31 projetos próprios distintos no catálogo: 23 em repositórios independentes e 8 aplicações web independentes. / 31 distinct educational projects; forks excluded. [Progresso V4](https://github.com/Rafaelvsmarques/rafaelvsmarques.github.io/blob/main/PORTFOLIO_V4.md) · [Radar de 115 candidatos open source](https://github.com/Rafaelvsmarques/rafaelvsmarques.github.io/blob/main/OPEN_SOURCE_RADAR.md).
+
+## Aplicações Full Stack | Local full-stack applications
+
+| Projeto / Project | Recurso / Feature |
+| --- | --- |
+| [API Contract Watch](https://github.com/Rafaelvsmarques/api-contract-watch) | Comparação de contratos OpenAPI / API contract comparison |
+| [Durable Task Queue](https://github.com/Rafaelvsmarques/durable-task-queue) | Persistência SQLite, concorrência, leases e retentativas / durable queue and atomic claims |
+| [Retrieval Eval Bench](https://github.com/Rafaelvsmarques/retrieval-eval-bench) | Avaliação de precisão, recall, ranking e referências para RAG / retrieval evaluation |
+
+FastAPI, interface web e testes locais. Back-ends executáveis localmente; não hospedados no GitHub Pages. / Local execution, not hosted back ends.
 
 ## Cursos e capacitações | Courses and training
 
