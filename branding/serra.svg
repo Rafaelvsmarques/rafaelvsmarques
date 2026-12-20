@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 236" width="1200" height="236" role="img" aria-labelledby="titulo">
+<title id="titulo">Rafael Marques • Belo Horizonte, Minas Gerais</title>
+<defs>
+<linearGradient id="sky" x2="1" y2=".25"><stop stop-color="#08192d"/><stop offset=".5" stop-color="#123750"/><stop offset="1" stop-color="#438685"/></linearGradient>
+<linearGradient id="sol" x2="0" y2="1"><stop stop-color="#ffebbd"/><stop offset="1" stop-color="#f8a575"/></linearGradient>
+<clipPath id="moldura"><rect width="1200" height="236" rx="19"/></clipPath>
+</defs>
+<g clip-path="url(#moldura)">
+<path fill="url(#sky)" d="M0 0h1200v236H0z"/>
+<g fill="none" stroke="#b4ecdc" opacity=".25"><circle cx="964" cy="115" r="94"/><circle cx="964" cy="115" r="123"/><circle cx="964" cy="115" r="161"/></g>
+<circle cx="964" cy="115" r="65" fill="url(#sol)"/>
+<path fill="#447f84" d="M490 235L685 144 703 146 797 94 833 111 871 105 933 134 964 125 1003 144 1200 54V236Z"/>
+<path fill="#285d6b" d="M510 236L672 153 708 166 807 127 866 155 908 142 982 161 1094 95 1127 106 1200 88V236Z"/>
+<path fill="#163e55" d="M360 236L578 194 685 177 714 187 770 169 845 190 941 165 985 182 1057 151 1200 105V236Z"/>
+<path fill="#0b263d" d="M0 202Q214 231 494 215T752 205L891 178 937 189 1024 163 1071 181 1200 145V236H0Z"/>
+<path d="M434 229Q780 204 825 176T966 154 1200 116" stroke="#95ddd1" fill="none" opacity=".6"/>
+<g font-family="DejaVu Sans,Arial,sans-serif"><text x="52" y="111" fill="#f6fafb" font-size="66" font-weight="bold" letter-spacing="-2">Rafael Marques</text>
+<text x="56" y="160" font-size="25" fill="#b9e9e0" letter-spacing="1">Belo Horizonte, Minas Gerais</text></g></g></svg>
