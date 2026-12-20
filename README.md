@@ -1,3 +1,5 @@
+[![Capa editorial gerada por IA: ambiente de tecnologia, sem representar um local de trabalho real](https://raw.githubusercontent.com/Rafaelvsmarques/rafaelvsmarques.github.io/main/assets/portfolio-cover.webp)](https://rafaelvsmarques.github.io/)
+
 # Olá, eu sou Rafael Marques 👋
 
 <img src="https://raw.githubusercontent.com/Rafaelvsmarques/rafaelvsmarques.github.io/main/assets/rafael.webp" width="112" align="right" alt="Foto de Rafael Marques" />
