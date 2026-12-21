@@ -8,6 +8,8 @@ No **[Trilha MG](https://github.com/Rafaelvsmarques/trilha-mg)**, explorei uma s
 
 ### Outros projetos que desenvolvi
 
+- **[SpecPilot AI](https://github.com/Rafaelvsmarques/specpilot-ai)** — laboratório de revisão de requisitos com aprendizado supervisionado em Python, ferramentas controladas e decisão humana.
+
 - **[SupportOps AI](https://github.com/Rafaelvsmarques/supportops-ai)** — organiza chamados de suporte por impacto e sugere orientações com base em documentação.
 - **[Evidence Ledger](https://github.com/Rafaelvsmarques/evidence-ledger)** — registra a transferência de arquivos fictícios e verifica se o conteúdo mudou.
 - **[Agent Guardrails](https://github.com/Rafaelvsmarques/agent-guardrails)** — testa quando uma ação automatizada deve aguardar autorização humana.
