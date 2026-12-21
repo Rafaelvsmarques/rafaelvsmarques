@@ -1,39 +1,61 @@
-<img src="branding/serra.svg" width="100%" alt="Rafael Marques em Belo Horizonte, Minas Gerais" />
+<img src="branding/serra.svg" width="100%" alt="Rafael Marques — Belo Horizonte, Minas Gerais" />
 
-## IA aplicada, automação e perícia digital
+<p align="center">
+  <img src="https://rafaelvsmarques.github.io/assets/rafael.webp" width="144" height="144" alt="Fotografia real de Rafael Marques" />
+</p>
 
-Trabalhei com suporte a sistemas do Judiciário e hoje atuo como perito judicial em informática. Quando investigo um problema, quero entender o que aconteceu e como outra pessoa pode conferir o resultado. É essa pergunta que levo para os meus projetos de software.
+<h2 align="center">IA aplicada · Automação · Desenvolvimento de software</h2>
 
-No **[Trilha MG](https://github.com/Rafaelvsmarques/trilha-mg)**, explorei uma situação comum no atendimento público. Uma consulta de protocolo pode receber um rascunho gerado por IA. Se o chamado inclui um CPF, o sistema encaminha o caso para revisão humana. Nos dois casos, é possível conferir a decisão e o custo sem guardar o texto original.
+<p align="center">
+  <a href="https://rafaelvsmarques.github.io/">Portfólio PT</a> ·
+  <a href="https://rafaelvsmarques.github.io/en.html">English portfolio</a> ·
+  <a href="https://www.linkedin.com/in/rafaelvsmarques33/">LinkedIn</a> ·
+  <a href="https://rafaelvsmarques.github.io/assets/Curriculo_Publico_Rafael_Marques.pdf">Currículo / CV (PDF)</a>
+</p>
 
-### Outros projetos que desenvolvi
+## 👋 Sobre mim
 
-- **[SpecPilot AI](https://github.com/Rafaelvsmarques/specpilot-ai)** — laboratório de revisão de requisitos com aprendizado supervisionado em Python, ferramentas controladas e decisão humana.
+Sou formado em Análise e Desenvolvimento de Sistemas e atuo com tecnologia da informação, suporte, documentação técnica e perícia judicial em informática. Minha trajetória inclui suporte a usuários em ambiente do Judiciário, implantação de sistemas, infraestrutura e docência de informática.
 
-- **[SupportOps AI](https://github.com/Rafaelvsmarques/supportops-ai)** — organiza chamados de suporte por impacto e sugere orientações com base em documentação.
-- **[Evidence Ledger](https://github.com/Rafaelvsmarques/evidence-ledger)** — registra a transferência de arquivos fictícios e verifica se o conteúdo mudou.
-- **[Agent Guardrails](https://github.com/Rafaelvsmarques/agent-guardrails)** — testa quando uma ação automatizada deve aguardar autorização humana.
+Busco oportunidades júnior em **IA aplicada, desenvolvimento de software e automação**. Minha experiência em investigação digital orienta como construo projetos: decisões rastreáveis, testes reproduzíveis, revisão humana e evidências que outra pessoa possa conferir.
 
-Uso Python, SQL e APIs nesses estudos. Também desenvolvo interfaces com React e TypeScript. Busco oportunidades em desenvolvimento de software, IA aplicada e automação.
+## 🧰 Tecnologias
 
-**[Portfólio](https://rafaelvsmarques.github.io/)**　·　[LinkedIn](https://www.linkedin.com/in/rafaelvsmarques33/)　·　[Currículo em PDF](https://rafaelvsmarques.github.io/assets/Curriculo_Publico_Rafael_Marques.pdf)　·　[English](https://rafaelvsmarques.github.io/en.html)
+<img src="branding/stack.svg" width="100%" alt="Análise técnica: Python, SQLite, Linux e Git. Projetos web: React, TypeScript, JavaScript e Vite. Estudos de IA e integração: FastAPI, Docker, Ollama e GitHub." />
 
-### Experimente no navegador
+- **Experiência profissional:** suporte N1/N2, infraestrutura, documentação e análise de evidências digitais.
+- **Projetos demonstráveis:** interfaces React/TypeScript, APIs, análise de dados, automação e avaliação de respostas de IA.
+- **Em desenvolvimento:** engenharia de prompts, RAG, integração de modelos e boas práticas de software.
 
-- [Model Router Lab](https://rafaelvsmarques.github.io/labs/model-router-lab/) — seleção determinística de modelos simulados por restrições.
-- [Prompt Contract Lab](https://rafaelvsmarques.github.io/labs/prompt-contract-lab/) — validação de respostas estruturadas e fontes autorizadas.
-- [RAG Chunk Planner](https://rafaelvsmarques.github.io/labs/rag-chunk-planner/) — segmentação de textos fictícios e controle do orçamento de palavras.
+## 🚀 Projetos em destaque
 
-### Tecnologias e competências
+| Projeto | O que demonstra |
+| --- | --- |
+| **[Trilha MG](https://github.com/Rafaelvsmarques/trilha-mg)** | Atendimento público ilustrativo, avaliação de IA, rastreabilidade e revisão humana quando há dados sensíveis. |
+| **[SpecPilot AI](https://github.com/Rafaelvsmarques/specpilot-ai)** | Revisão de requisitos, aprendizado supervisionado e ferramentas controladas em Python. |
+| **[SupportOps AI](https://github.com/Rafaelvsmarques/supportops-ai)** | Triagem de chamados e respostas fundamentadas em documentação. |
+| **[Evidence Ledger](https://github.com/Rafaelvsmarques/evidence-ledger)** | Integridade de arquivos fictícios e registro de movimentação de evidências. |
+| **[Agent Guardrails](https://github.com/Rafaelvsmarques/agent-guardrails)** | Limites de autorização e revisão humana para ações automatizadas. |
 
-- **Experiência técnica:** suporte N1/N2, infraestrutura, análise de evidências digitais e documentação.
-- **Ferramentas de análise:** Python, SQLite, Git, Linux e ferramentas forenses.
-- **Projetos e aprendizagem:** React, TypeScript, JavaScript, Vite, APIs REST, FastAPI, IA aplicada e RAG.
+Os projetos demonstram aprendizado com dados sintéticos e ambientes controlados; não representam sistemas em produção ou casos judiciais reais.
 
-[Veja as competências por evidência e os demais estudos no portfólio.](https://rafaelvsmarques.github.io/#competencias)
+### 🧪 Laboratórios interativos
 
-### About me
+- [Model Router Lab](https://rafaelvsmarques.github.io/labs/model-router-lab/) — seleção determinística de modelos simulados.
+- [Prompt Contract Lab](https://rafaelvsmarques.github.io/labs/prompt-contract-lab/) — validação de respostas e fontes autorizadas.
+- [RAG Chunk Planner](https://rafaelvsmarques.github.io/labs/rag-chunk-planner/) — segmentação de textos sintéticos e orçamento de palavras.
+- [Catálogo completo de projetos e laboratórios](https://rafaelvsmarques.github.io/#projetos)
 
-I have a background in IT support and digital forensics. I'm developing my skills in applied AI, automation and software development through documented learning projects with synthetic data. I'm seeking junior opportunities in Brazil and with international teams. Native Portuguese; intermediate English (level 1).
+## 🎓 Formação e aprendizado contínuo
 
-[English portfolio and project catalogue](https://rafaelvsmarques.github.io/en.html)
+- Graduação em **Análise e Desenvolvimento de Sistemas**.
+- Estudos de pós-graduação em **Gestão e Governança de TI**; sem presumir conclusão.
+- Formação complementar em fundamentos de IA generativa, engenharia de prompts, computação em nuvem e segurança, com cursos e comprovantes de conclusão DIO registrados no portfólio.
+
+[Consultar formação, cursos e competências](https://rafaelvsmarques.github.io/#competencias).
+
+## 🌎 English
+
+I have a background in IT support, infrastructure, implementation, IT teaching and digital forensics. I build documented learning projects in applied AI, automation and software development using synthetic data. I am seeking junior opportunities in Brazil and with international teams. Native Portuguese; intermediate English (level 1).
+
+**[View my portfolio in English](https://rafaelvsmarques.github.io/en.html)** · **[Connect on LinkedIn](https://www.linkedin.com/in/rafaelvsmarques33/)**
