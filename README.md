@@ -15,3 +15,23 @@ No **[Trilha MG](https://github.com/Rafaelvsmarques/trilha-mg)**, explorei uma s
 Uso Python, SQL e APIs nesses estudos. Também desenvolvo interfaces com React e TypeScript. Busco oportunidades em desenvolvimento de software, IA aplicada e automação.
 
 **[Portfólio](https://rafaelvsmarques.github.io/)**　·　[LinkedIn](https://www.linkedin.com/in/rafaelvsmarques33/)　·　[Currículo em PDF](https://rafaelvsmarques.github.io/assets/Curriculo_Publico_Rafael_Marques.pdf)　·　[English](https://rafaelvsmarques.github.io/en.html)
+
+### Experimente no navegador
+
+- [Model Router Lab](https://rafaelvsmarques.github.io/labs/model-router-lab/) — seleção determinística de modelos simulados por restrições.
+- [Prompt Contract Lab](https://rafaelvsmarques.github.io/labs/prompt-contract-lab/) — validação de respostas estruturadas e fontes autorizadas.
+- [RAG Chunk Planner](https://rafaelvsmarques.github.io/labs/rag-chunk-planner/) — segmentação de textos fictícios e controle do orçamento de palavras.
+
+### Tecnologias e competências
+
+- **Experiência técnica:** suporte N1/N2, infraestrutura, análise de evidências digitais e documentação.
+- **Ferramentas de análise:** Python, SQLite, Git, Linux e ferramentas forenses.
+- **Projetos e aprendizagem:** React, TypeScript, JavaScript, Vite, APIs REST, FastAPI, IA aplicada e RAG.
+
+[Veja as competências por evidência e os demais estudos no portfólio.](https://rafaelvsmarques.github.io/#competencias)
+
+### About me
+
+I have a background in IT support and digital forensics. I'm developing my skills in applied AI, automation and software development through documented learning projects with synthetic data. I'm seeking junior opportunities in Brazil and with international teams. Native Portuguese; intermediate English (level 1).
+
+[English portfolio and project catalogue](https://rafaelvsmarques.github.io/en.html)
