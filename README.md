@@ -34,7 +34,7 @@ Busco oportunidades júnior em **IA aplicada, desenvolvimento de software e auto
 - ⚙️ **Consultoria e implantação** — experiência em implantação de sistemas, suporte e documentação técnica.
 - 🎓 **Docência em informática** — atuação como instrutor no Grau Técnico.
 
-[Conheça minha trajetória e atuação no portfólio](https://rafaelvsmarques.github.io/#sobre).
+**[Conheça minha atuação em perícia judicial e computação forense](https://rafaelvsmarques.github.io/forense.html)**
 
 ## Tecnologias
 
@@ -93,4 +93,4 @@ I am an IT professional and digital forensics practitioner based in Belo Horizon
 
 I build documented learning projects in applied AI, automation and software development using synthetic data. I am seeking junior opportunities in Brazil and with international teams. Native Portuguese; intermediate English (level 1).
 
-**[English portfolio](https://rafaelvsmarques.github.io/en.html)** · **[Featured projects](#projetos-em-destaque)** · **[Connect on LinkedIn](https://www.linkedin.com/in/rafaelvsmarques33/)**
+**[English portfolio](https://rafaelvsmarques.github.io/en.html)** · **[Digital forensics practice](https://rafaelvsmarques.github.io/forensics.html)** · **[Featured projects](#projetos-em-destaque)** · **[Connect on LinkedIn](https://www.linkedin.com/in/rafaelvsmarques33/)**
