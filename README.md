@@ -23,6 +23,8 @@ Busco oportunidades júnior em **IA aplicada, desenvolvimento de software e auto
 
 <img src="branding/stack.svg" width="100%" alt="Análise técnica: Python, SQLite, Linux e Git. Projetos web: React, TypeScript, JavaScript e Vite. Estudos de IA e integração: FastAPI, Docker, Ollama e GitHub." />
 
+**Tecnologias por contexto:** Python, SQLite, Linux e Git (análise técnica); React, TypeScript, JavaScript e Vite (projetos web); FastAPI, Docker, Ollama e GitHub (IA e integração em estudo).
+
 - **Experiência profissional:** suporte N1/N2, infraestrutura, documentação e análise de evidências digitais.
 - **Projetos demonstráveis:** interfaces React/TypeScript, APIs, análise de dados, automação e avaliação de respostas de IA.
 - **Em desenvolvimento:** engenharia de prompts, RAG, integração de modelos e boas práticas de software.
