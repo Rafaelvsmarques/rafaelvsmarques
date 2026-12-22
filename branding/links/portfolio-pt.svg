@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="name" width="132" height="36" viewBox="0 0 132 36">
+  <title id="name">Portfólio PT</title>
+  <rect x="0.5" y="0.5" width="131" height="35" rx="9" fill="#152B42" stroke="#70DFC2"/>
+  <rect x="5" y="5" width="25" height="26" rx="6" fill="#223D58"/>
+  <g transform="translate(8 8) scale(0.83)" fill="#70DFC2"><g fill="none" stroke="#70DFC2" stroke-width="1.75"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3 4.5 6 4.5 9s-1.5 6-4.5 9c-3-3-4.5-6-4.5-9S9 6 12 3Z"/></g></g>
+  <text x="38" y="18" dominant-baseline="central" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="600" fill="#F6F8FF">Portfólio PT</text>
+</svg>
