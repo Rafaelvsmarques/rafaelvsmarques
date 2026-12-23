@@ -1,7 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="name" width="132" height="36" viewBox="0 0 132 36">
-  <title id="name">CSS3</title>
-  <rect x="0.5" y="0.5" width="131" height="35" rx="9" fill="#213E72" stroke="#ADE0FF"/>
-  <rect x="5" y="5" width="25" height="26" rx="6" fill="#2F528C"/>
-  <g transform="translate(8 8) scale(0.83)" color="#ADE0FF"><path d="M3 2h18l-1.8 17.5L12 22l-7.2-2.5L3 2Z" fill="currentColor"/><path d="M7 6h10l-.7 9.8-4.3 1.5-4.2-1.5-.3-3h2.4l.1 1.3 2 .7 2-.7.1-1.6H8.2l.2-2.2h5.9l.1-1.8H7.2L7 6Z" fill="#213E72"/></g>
-  <text x="38" y="18" dominant-baseline="central" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="600" fill="#F6F8FF">CSS3</text>
-</svg>
