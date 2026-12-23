@@ -86,7 +86,7 @@ Projetos de aprendizagem com dados sintéticos e ambientes controlados, desenvol
 - **[Prompt Contract Lab](https://rafaelvsmarques.github.io/labs/prompt-contract-lab/)** — validação de respostas e fontes autorizadas.
 - **[RAG Chunk Planner](https://rafaelvsmarques.github.io/labs/rag-chunk-planner/)** — segmentação de textos sintéticos e orçamento de palavras.
 
-**[Todos os projetos](https://rafaelvsmarques.github.io/#projetos)** · **[Todos os laboratórios](https://rafaelvsmarques.github.io/#labs)**
+**[Todos os projetos](https://rafaelvsmarques.github.io/projetos.html)** · **[Todos os laboratórios](https://rafaelvsmarques.github.io/laboratorios.html)**
 
 ## Formação
 
@@ -94,7 +94,7 @@ Projetos de aprendizagem com dados sintéticos e ambientes controlados, desenvol
 - Estudos de pós-graduação em **Gestão e Governança de TI**.
 - Formação complementar em fundamentos de IA generativa, engenharia de prompts, computação em nuvem e segurança, com cursos e comprovantes de conclusão DIO registrados no portfólio.
 
-[Consultar formação, cursos e competências](https://rafaelvsmarques.github.io/#competencias).
+[Consultar formação, cursos e competências](https://rafaelvsmarques.github.io/competencias.html).
 
 ## English
 
@@ -102,5 +102,5 @@ I am an IT professional and digital forensics practitioner based in Belo Horizon
 
 I build documented learning projects in applied AI, automation and software development using synthetic data. I am seeking IT support, infrastructure and systems roles, as well as junior opportunities in applied AI, automation and development. [Try the Trilha MG demo](https://rafaelvsmarques.github.io/labs/trilha-mg/). Native Portuguese; intermediate English (level 1).
 
-**[English portfolio](https://rafaelvsmarques.github.io/en.html)** · **[Digital forensics practice](https://rafaelvsmarques.github.io/forensics.html)** · **[Featured projects](#projetos-em-destaque)** · **[Connect on LinkedIn](https://www.linkedin.com/in/rafaelvsmarques33/)**
+**[English portfolio](https://rafaelvsmarques.github.io/en.html)** · **[Projects](https://rafaelvsmarques.github.io/projects.html)** · **[Labs](https://rafaelvsmarques.github.io/labs.html)** · **[Skills](https://rafaelvsmarques.github.io/skills.html)** · **[Digital forensics practice](https://rafaelvsmarques.github.io/forensics.html)** · **[Featured projects](#projetos-em-destaque)** · **[Connect on LinkedIn](https://www.linkedin.com/in/rafaelvsmarques33/)**
 
