@@ -25,7 +25,9 @@
 
 Sou formado em **Análise e Desenvolvimento de Sistemas**, com atuação em tecnologia da informação e perícia judicial em informática. Minha trajetória conecta suporte, implantação, infraestrutura e docência à construção de soluções de IA responsável.
 
-Busco oportunidades júnior em **IA aplicada, desenvolvimento de software e automação**. Nos meus projetos, priorizo decisões rastreáveis, testes reproduzíveis, revisão humana e evidências verificáveis.
+Busco oportunidades em **suporte, infraestrutura e sistemas**, além de posições júnior em **IA aplicada, desenvolvimento e automação**. Nos meus projetos, priorizo decisões rastreáveis, testes reproduzíveis, revisão humana e evidências verificáveis.
+
+**Projeto em destaque: [Trilha MG — demonstração online](https://rafaelvsmarques.github.io/labs/trilha-mg/)** · [Código e evidências](https://github.com/Rafaelvsmarques/trilha-mg). Laboratório independente de governança de IA, com classificação, revisão humana, orçamento e auditoria em dados sintéticos.
 
 ## Trajetória profissional
 
@@ -56,7 +58,7 @@ Busco oportunidades júnior em **IA aplicada, desenvolvimento de software e auto
 
 ## Projetos em destaque
 
-Projetos de aprendizagem com dados sintéticos e ambientes controlados. Não representam sistemas em produção nem casos judiciais reais.
+Projetos de aprendizagem com dados sintéticos e ambientes controlados, desenvolvidos com assistência de IA e limitações documentadas. Não representam sistemas em produção nem casos judiciais reais.
 
 ### 🤖 IA aplicada e automação
 
@@ -91,6 +93,6 @@ Projetos de aprendizagem com dados sintéticos e ambientes controlados. Não rep
 
 I am an IT professional and digital forensics practitioner based in Belo Horizonte, Brazil. My background includes N1/N2 technical support in a judicial environment, infrastructure, system implementation, IT teaching and court-appointed computer forensics.
 
-I build documented learning projects in applied AI, automation and software development using synthetic data. I am seeking junior opportunities in Brazil and with international teams. Native Portuguese; intermediate English (level 1).
+I build documented learning projects in applied AI, automation and software development using synthetic data. I am seeking IT support, infrastructure and systems roles, as well as junior opportunities in applied AI, automation and development. [Try the Trilha MG demo](https://rafaelvsmarques.github.io/labs/trilha-mg/). Native Portuguese; intermediate English (level 1).
 
 **[English portfolio](https://rafaelvsmarques.github.io/en.html)** · **[Digital forensics practice](https://rafaelvsmarques.github.io/forensics.html)** · **[Featured projects](#projetos-em-destaque)** · **[Connect on LinkedIn](https://www.linkedin.com/in/rafaelvsmarques33/)**
