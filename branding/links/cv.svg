@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="name" width="132" height="36" viewBox="0 0 132 36">
   <title id="name">CV / PDF</title>
-  <rect x="0.5" y="0.5" width="131" height="35" rx="9" fill="#152B42" stroke="#DCADFF"/>
-  <rect x="5" y="5" width="25" height="26" rx="6" fill="#223D58"/>
+  <rect x="0.5" y="0.5" width="131" height="35" rx="9" fill="#633439" stroke="#FFC0AD"/>
+  <rect x="5" y="5" width="25" height="26" rx="6" fill="#7D4347"/>
   <g transform="translate(8 8) scale(0.83)" fill="#DCADFF"><g fill="none" stroke="#DCADFF" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3h8l4 4v14H6zM14 3v5h4M9 12h6M9 16h6"/></g></g>
   <text x="38" y="18" dominant-baseline="central" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="600" fill="#F6F8FF">CV / PDF</text>
 </svg>
