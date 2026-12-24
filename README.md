@@ -1,4 +1,4 @@
-<img src="branding/serra.svg" width="100%" alt="Rafael Marques — Belo Horizonte, Minas Gerais" />
+<img src="branding/ai-systems.svg" width="100%" alt="Rafael Marques — RAG, LLMs, Python e agentes de IA — Belo Horizonte, Minas Gerais" />
 
 <p align="center">
   <img src="https://rafaelvsmarques.github.io/assets/rafael.webp" width="128" height="128" alt="Fotografia real de Rafael Marques" />
