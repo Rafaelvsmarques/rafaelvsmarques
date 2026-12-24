@@ -4,7 +4,8 @@
   <img src="https://rafaelvsmarques.github.io/assets/rafael.webp" width="128" height="128" alt="Fotografia real de Rafael Marques" />
 </p>
 
-<h2 align="center">Suporte e infraestrutura · Perícia digital · IA aplicada e automação</h2>
+<h2 align="center">Analista de TI · Suporte N1/N2, sistemas e infraestrutura</h2>
+<p align="center">Perícia digital · IA aplicada e automação · Belo Horizonte, MG</p>
 
 <p align="center">
   <a href="https://rafaelvsmarques.github.io/"><img src="branding/links/portfolio-pt.svg" width="132" height="36" alt="Portfólio em português" /></a>
@@ -15,59 +16,61 @@
 
 <p align="center">
   <a href="#trajetória-profissional">Trajetória</a> ·
-  <a href="#tecnologias">Tecnologias</a> ·
   <a href="#projetos-em-destaque">Projetos</a> ·
+  <a href="#tecnologias">Competências</a> ·
   <a href="#formação">Formação</a> ·
   <a href="#english">English</a>
 </p>
 
-## Sobre mim
+<a id="sobre-mim"></a>
 
-Sou formado em **Análise e Desenvolvimento de Sistemas**, com atuação em tecnologia da informação e perícia judicial em informática. Minha trajetória conecta suporte, implantação, infraestrutura e docência à construção de soluções de IA responsável.
+## Perfil profissional
 
-Busco oportunidades em **suporte, infraestrutura e sistemas**, além de posições júnior em **IA aplicada, desenvolvimento e automação**. Nos meus projetos, priorizo decisões rastreáveis, testes reproduzíveis, revisão humana e evidências verificáveis.
+Profissional de TI formado em **Análise e Desenvolvimento de Sistemas**, com experiência em suporte N1/N2, infraestrutura, implantação de sistemas e perícia judicial em informática. Minha atuação combina diagnóstico técnico, atendimento ao usuário, documentação, análise de evidências digitais e resolução de incidentes.
 
-**Projeto em destaque: [Trilha MG — demonstração online](https://rafaelvsmarques.github.io/labs/trilha-mg/)** · [Código e evidências](https://github.com/Rafaelvsmarques/trilha-mg). Laboratório independente de governança de IA, com classificação, revisão humana, orçamento e auditoria em dados sintéticos.
+Desenvolvo projetos independentes de IA aplicada e automação, com foco em governança, avaliação de recuperação de informações (RAG), integração de APIs e revisão humana. Uso dados sintéticos, testes reproduzíveis e limitações explícitas.
+
+**Interesses profissionais:** suporte, infraestrutura, sistemas, governança de TI, computação forense, desenvolvimento e IA aplicada. Disponível para oportunidades presenciais, híbridas e remotas.
 
 ## Trajetória profissional
 
-- **Perícia judicial em informática** — atuação na Justiça do Trabalho e Estadual, com análise de sistemas, registros e arquivos digitais; integridade, metadados, cadeia de custódia, laudos e respostas a quesitos. Diligências e análise remota conforme o escopo.
 - **Suporte e infraestrutura** — experiência N1/N2 na Ilha Service, em ambiente do TRF6 (PJe, eproc, SEI), e com redes na UPNET.
+- **Perícia judicial em informática** — atuação na Justiça do Trabalho e Estadual, com análise de sistemas, registros e arquivos digitais; integridade, metadados, cadeia de custódia, laudos e respostas a quesitos. Diligências e análise remota conforme o escopo.
 - **Consultoria e implantação** — experiência em implantação de sistemas, suporte e documentação técnica.
 - **Docência em informática** — atuação como instrutor no Grau Técnico.
 
 **[Conheça minha atuação em perícia judicial e computação forense](https://rafaelvsmarques.github.io/forense.html)**
 
-## Tecnologias
-
-- **Experiência profissional:** suporte N1/N2, infraestrutura e redes, sistemas, documentação e análise de evidências digitais.
-- **Projetos demonstráveis:** Python, SQLite, Git/GitHub, Linux, React, TypeScript, JavaScript, Vite, APIs REST, FastAPI, análise de dados e automação.
-- **Estudos e laboratórios:** Docker, Ollama, engenharia de prompts, RAG, LLMs, agentes de IA, avaliação de respostas e integração de modelos.
-
 ## Projetos em destaque
 
-Projetos de aprendizagem com dados sintéticos e ambientes controlados, desenvolvidos com assistência de IA e limitações documentadas. Não representam sistemas em produção nem casos judiciais reais.
+Portfólio independente de engenharia aplicada, com dados sintéticos, desenvolvimento assistido por IA e limites documentados. Os projetos não representam sistemas em produção nem casos judiciais reais.
 
-### IA aplicada e automação
+| Projeto | Competência demonstrada |
+| --- | --- |
+| [Trilha MG](https://github.com/Rafaelvsmarques/trilha-mg) · [Demo online](https://rafaelvsmarques.github.io/labs/trilha-mg/) | Governança de IA, revisão humana, rastreabilidade e orçamento. |
+| [SupportOps AI](https://github.com/Rafaelvsmarques/supportops-ai) | Triagem de chamados, SLA e orientação baseada em documentação. |
+| [API Incident Lab](https://github.com/Rafaelvsmarques/api-incident-lab) · [Testes de navegador](https://github.com/Rafaelvsmarques/api-incident-lab/actions/runs/51624297812) | Diagnóstico de APIs, retentativas e evidências técnicas. |
+| [Evidence Ledger](https://github.com/Rafaelvsmarques/evidence-ledger) | Integridade de arquivos fictícios, SHA-256 e registro da cadeia de custódia. |
+| [Retrieval Eval Bench](https://github.com/Rafaelvsmarques/retrieval-eval-bench) | Avaliação de rankings de recuperação e referências em casos sintéticos. |
+| [Agent Guardrails](https://github.com/Rafaelvsmarques/agent-guardrails) · [CI aprovada](https://github.com/Rafaelvsmarques/agent-guardrails/actions/runs/51615559936) | Autorização e revisão humana de ações simuladas. |
 
-- **[Trilha MG](https://github.com/Rafaelvsmarques/trilha-mg)** — atendimento público ilustrativo, avaliação de IA, rastreabilidade e revisão humana.
-- **[Retrieval Eval Bench](https://github.com/Rafaelvsmarques/retrieval-eval-bench)** — avaliação de rankings de recuperação e referências em casos sintéticos.
-- **[Agent Guardrails](https://github.com/Rafaelvsmarques/agent-guardrails)** — limites de autorização e revisão humana de ações simuladas. [CI aprovada](https://github.com/Rafaelvsmarques/agent-guardrails/actions/runs/51615559936).
-- **[SpecPilot AI](https://github.com/Rafaelvsmarques/specpilot-ai)** — revisão de requisitos, aprendizado supervisionado e ferramentas controladas em Python.
+<details>
+<summary>Outros projetos e laboratórios interativos</summary>
 
-### Suporte, infraestrutura e perícia digital
+- [SpecPilot AI](https://github.com/Rafaelvsmarques/specpilot-ai) — revisão de requisitos, aprendizado supervisionado e ferramentas controladas em Python.
+- [Model Router Lab](https://rafaelvsmarques.github.io/labs/model-router-lab/) — seleção determinística de modelos simulados.
+- [Prompt Contract Lab](https://rafaelvsmarques.github.io/labs/prompt-contract-lab/) — validação de respostas e fontes autorizadas.
+- [RAG Chunk Planner](https://rafaelvsmarques.github.io/labs/rag-chunk-planner/) — segmentação de textos sintéticos e orçamento de palavras.
 
-- **[SupportOps AI](https://github.com/Rafaelvsmarques/supportops-ai)** — triagem de chamados e respostas fundamentadas em documentação.
-- **[API Incident Lab](https://github.com/Rafaelvsmarques/api-incident-lab)** — diagnóstico de incidentes de integração, retentativas e registros de evidência técnica. [Testes de navegador aprovados](https://github.com/Rafaelvsmarques/api-incident-lab/actions/runs/51624297812).
-- **[Evidence Ledger](https://github.com/Rafaelvsmarques/evidence-ledger)** — integridade de arquivos fictícios e registro de cadeia de custódia.
-
-### Laboratórios interativos
-
-- **[Model Router Lab](https://rafaelvsmarques.github.io/labs/model-router-lab/)** — seleção determinística de modelos simulados.
-- **[Prompt Contract Lab](https://rafaelvsmarques.github.io/labs/prompt-contract-lab/)** — validação de respostas e fontes autorizadas.
-- **[RAG Chunk Planner](https://rafaelvsmarques.github.io/labs/rag-chunk-planner/)** — segmentação de textos sintéticos e orçamento de palavras.
+</details>
 
 **[Todos os projetos](https://rafaelvsmarques.github.io/#projetos)** · **[Todos os laboratórios](https://rafaelvsmarques.github.io/#labs)** · **[Histórico de repositórios](https://github.com/Rafaelvsmarques?tab=repositories)**
+
+## Tecnologias
+
+- **Atuação profissional:** suporte N1/N2, redes, infraestrutura, sistemas, resolução de incidentes, documentação e perícia digital (PJe, eproc, SEI no contexto de suporte e atuação judicial).
+- **Desenvolvimento demonstrável:** Python, SQLite/SQL, Git/GitHub, Linux, JavaScript, TypeScript, React, Vite, FastAPI, APIs REST e automação.
+- **Estudos e laboratórios de IA:** RAG, LLMs, agentes de IA, engenharia de prompts, avaliação de respostas e integração de modelos; Docker e Ollama em estudo e laboratório.
 
 ## Formação
 
@@ -90,6 +93,6 @@ Projetos de aprendizagem com dados sintéticos e ambientes controlados, desenvol
 
 I am an IT professional and digital forensics practitioner based in Belo Horizonte, Brazil. My background includes N1/N2 technical support in a judicial environment, infrastructure, system implementation, IT teaching and court-appointed computer forensics.
 
-I build documented learning projects in applied AI, automation and software development using synthetic data. I am seeking IT support, infrastructure and systems roles, as well as junior opportunities in applied AI, automation and development. [Try the Trilha MG demo](https://rafaelvsmarques.github.io/labs/trilha-mg/). Native Portuguese; intermediate English.
+I develop independent, documented learning projects in applied AI, automation and software engineering using synthetic data and reproducible tests. I am open to on-site, hybrid and remote opportunities in IT support, infrastructure, systems, IT governance, digital forensics, software development and applied AI. [Try the Trilha MG demo](https://rafaelvsmarques.github.io/labs/trilha-mg/). Native Portuguese; intermediate English.
 
 **[English portfolio](https://rafaelvsmarques.github.io/en.html)** · **[Digital forensics practice](https://rafaelvsmarques.github.io/forensics.html)** · **[Featured projects](#projetos-em-destaque)** · **[Connect on LinkedIn](https://www.linkedin.com/in/rafaelvsmarques33/)**
