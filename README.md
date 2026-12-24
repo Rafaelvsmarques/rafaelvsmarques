@@ -4,7 +4,7 @@
   <img src="https://rafaelvsmarques.github.io/assets/rafael.webp" width="128" height="128" alt="Fotografia real de Rafael Marques" />
 </p>
 
-<h2 align="center">Perícia digital · IA aplicada · Automação e desenvolvimento</h2>
+<h2 align="center">Suporte e infraestrutura · Perícia digital · IA aplicada e automação</h2>
 
 <p align="center">
   <a href="https://rafaelvsmarques.github.io/"><img src="branding/links/portfolio-pt.svg" width="132" height="36" alt="Portfólio em português" /></a>
@@ -40,21 +40,18 @@ Busco oportunidades em **suporte, infraestrutura e sistemas**, além de posiçõ
 
 ## Tecnologias
 
-**Análise técnica**
+<p>
+  <img src="branding/tech/python.svg" width="132" height="36" alt="Python" />
+  <img src="branding/tech/sqlite.svg" width="132" height="36" alt="SQLite" />
+  <img src="branding/tech/linux.svg" width="132" height="36" alt="Linux" />
+  <img src="branding/tech/git.svg" width="132" height="36" alt="Git" />
+  <img src="branding/tech/react.svg" width="132" height="36" alt="React" />
+  <img src="branding/tech/fastapi.svg" width="132" height="36" alt="FastAPI" />
+</p>
 
-<img src="branding/tech/python.svg" width="132" height="36" alt="Python" /> <img src="branding/tech/sqlite.svg" width="132" height="36" alt="SQLite" /> <img src="branding/tech/linux.svg" width="132" height="36" alt="Linux" /> <img src="branding/tech/git.svg" width="132" height="36" alt="Git" />
-
-**Projetos web**
-
-<img src="branding/tech/react.svg" width="132" height="36" alt="React" /> <img src="branding/tech/typescript.svg" width="132" height="36" alt="TypeScript" /> <img src="branding/tech/javascript.svg" width="132" height="36" alt="JavaScript" /> <img src="branding/tech/vite.svg" width="132" height="36" alt="Vite" />
-
-**IA e integração em estudo**
-
-<img src="branding/tech/fastapi.svg" width="132" height="36" alt="FastAPI" /> <img src="branding/tech/docker.svg" width="132" height="36" alt="Docker" /> <img src="branding/tech/ollama.svg" width="132" height="36" alt="Ollama" /> <img src="branding/tech/github.svg" width="132" height="36" alt="GitHub" />
-
-- **Experiência profissional:** suporte N1/N2, infraestrutura, documentação e análise de evidências digitais.
-- **Projetos demonstráveis:** Python, SQLite, Linux, Git, React, TypeScript, JavaScript, Vite, APIs, análise de dados e automação.
-- **Em desenvolvimento:** FastAPI, Docker, Ollama, GitHub, engenharia de prompts, RAG, LLMs, agentes de IA, avaliação de respostas e integração de modelos.
+- **Experiência profissional:** suporte N1/N2, infraestrutura e redes, sistemas, documentação e análise de evidências digitais.
+- **Projetos demonstráveis:** Python, SQLite, Git/GitHub, Linux, React, TypeScript, JavaScript, Vite, APIs REST, FastAPI, análise de dados e automação.
+- **Estudos e laboratórios:** Docker, Ollama, engenharia de prompts, RAG, LLMs, agentes de IA, avaliação de respostas e integração de modelos.
 
 ## Projetos em destaque
 
@@ -64,13 +61,13 @@ Projetos de aprendizagem com dados sintéticos e ambientes controlados, desenvol
 
 - **[Trilha MG](https://github.com/Rafaelvsmarques/trilha-mg)** — atendimento público ilustrativo, avaliação de IA, rastreabilidade e revisão humana.
 - **[Retrieval Eval Bench](https://github.com/Rafaelvsmarques/retrieval-eval-bench)** — avaliação de rankings de recuperação e referências em casos sintéticos.
-- **[Agent Guardrails](https://github.com/Rafaelvsmarques/agent-guardrails)** — limites de autorização e revisão humana de ações simuladas.
+- **[Agent Guardrails](https://github.com/Rafaelvsmarques/agent-guardrails)** — limites de autorização e revisão humana de ações simuladas. [CI aprovada](https://github.com/Rafaelvsmarques/agent-guardrails/actions/runs/51615559936).
 - **[SpecPilot AI](https://github.com/Rafaelvsmarques/specpilot-ai)** — revisão de requisitos, aprendizado supervisionado e ferramentas controladas em Python.
 
 ### 🛡️ Suporte, infraestrutura e perícia digital
 
 - **[SupportOps AI](https://github.com/Rafaelvsmarques/supportops-ai)** — triagem de chamados e respostas fundamentadas em documentação.
-- **[API Incident Lab](https://github.com/Rafaelvsmarques/api-incident-lab)** — diagnóstico de incidentes de integração, retentativas e registros de evidência técnica.
+- **[API Incident Lab](https://github.com/Rafaelvsmarques/api-incident-lab)** — diagnóstico de incidentes de integração, retentativas e registros de evidência técnica. [Testes de navegador aprovados](https://github.com/Rafaelvsmarques/api-incident-lab/actions/runs/51624297812).
 - **[Evidence Ledger](https://github.com/Rafaelvsmarques/evidence-ledger)** — integridade de arquivos fictícios e registro de cadeia de custódia.
 
 ### 🧪 Laboratórios interativos
@@ -79,7 +76,7 @@ Projetos de aprendizagem com dados sintéticos e ambientes controlados, desenvol
 - **[Prompt Contract Lab](https://rafaelvsmarques.github.io/labs/prompt-contract-lab/)** — validação de respostas e fontes autorizadas.
 - **[RAG Chunk Planner](https://rafaelvsmarques.github.io/labs/rag-chunk-planner/)** — segmentação de textos sintéticos e orçamento de palavras.
 
-**[Todos os projetos](https://rafaelvsmarques.github.io/#projetos)** · **[Todos os laboratórios](https://rafaelvsmarques.github.io/#labs)**
+**[Todos os projetos](https://rafaelvsmarques.github.io/#projetos)** · **[Todos os laboratórios](https://rafaelvsmarques.github.io/#labs)** · **[Histórico de repositórios](https://github.com/Rafaelvsmarques?tab=repositories)**
 
 ## Formação
 
