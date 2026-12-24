@@ -1,22 +1,16 @@
-<img src="branding/ai-systems.svg" width="100%" alt="Rafael Marques — sistemas, redes, APIs, perícia digital, Python, RAG, LLMs e agentes de IA — Belo Horizonte, Minas Gerais" />
+[<img src="https://rafaelvsmarques.github.io/assets/portfolio-cover.webp" width="100%" alt="Ambiente de desenvolvimento de software e tecnologia — capa oficial do portfólio de Rafael Marques" />](https://rafaelvsmarques.github.io/)
 
-<h2 align="center">Sistemas · Infraestrutura · Desenvolvimento e IA aplicada</h2>
-<p align="center">Python · APIs REST · Redes · Perícia digital</p>
+**Tecnologia da informação · Belo Horizonte, MG**
 
-<p align="center">
-  <a href="https://rafaelvsmarques.github.io/"><img src="branding/links/portfolio-pt.svg" width="132" height="36" alt="Portfólio em português" /></a>
-  <a href="https://rafaelvsmarques.github.io/en.html"><img src="branding/links/portfolio-en.svg" width="132" height="36" alt="Portfolio in English" /></a>
-  <a href="https://www.linkedin.com/in/rafaelvsmarques33/"><img src="branding/links/linkedin.svg" width="132" height="36" alt="Perfil profissional no LinkedIn" /></a>
-  <a href="https://rafaelvsmarques.github.io/assets/Curriculo_Publico_Rafael_Marques.pdf"><img src="branding/links/cv.svg" width="132" height="36" alt="Currículo público em PDF" /></a>
-</p>
+# Rafael Marques — TI, IA e automação
 
-<p align="center">
-  <a href="#projetos-em-destaque">Projetos</a> ·
-  <a href="#tecnologias">Tecnologias</a> ·
-  <a href="#trajetória-profissional">Trajetória</a> ·
-  <a href="#formação">Formação</a> ·
-  <a href="#english">English</a>
-</p>
+Sistemas · Infraestrutura · Desenvolvimento · Computação forense
+
+`Python` · `APIs REST` · `RAG` · `LLMs` · `Agents` · `Redes`
+
+**[Explorar portfólio](https://rafaelvsmarques.github.io/)** · [English](https://rafaelvsmarques.github.io/en.html) · [LinkedIn](https://www.linkedin.com/in/rafaelvsmarques33/) · [Currículo (PDF)](https://rafaelvsmarques.github.io/assets/Curriculo_Publico_Rafael_Marques.pdf)
+
+[Projetos](#projetos-em-destaque) · [Tecnologias](#tecnologias) · [Trajetória](#trajetória-profissional) · [Formação](#formação) · [English summary](#english)
 
 <a id="sobre-mim"></a>
 
@@ -24,9 +18,9 @@ Desenvolvo projetos independentes de IA aplicada, automação e sistemas em Pyth
 
 ## Projetos em destaque
 
-**[Acesse o portfólio interativo](https://rafaelvsmarques.github.io/)** · [Código do site](https://github.com/Rafaelvsmarques/rafaelvsmarques.github.io) — catálogo bilíngue, aplicações web, demonstrações e laboratórios.
+**[Portfólio interativo](https://rafaelvsmarques.github.io/)** · [Código do site](https://github.com/Rafaelvsmarques/rafaelvsmarques.github.io) — catálogo bilíngue, aplicações web, demonstrações e laboratórios.
 
-Cinco projetos complementares, selecionados por área técnica. São laboratórios independentes com dados sintéticos e documentação reproduzível; desenvolvimento assistido por IA quando indicado.
+Cinco projetos selecionados para mostrar diferentes áreas técnicas: governança de IA, suporte, infraestrutura, computação forense e desenvolvimento. Os laboratórios usam dados sintéticos e documentação reproduzível; desenvolvimento assistido por IA quando indicado.
 
 | Repositório | O que o código demonstra |
 | --- | --- |
