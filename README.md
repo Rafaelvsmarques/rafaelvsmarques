@@ -54,7 +54,7 @@ Busco oportunidades em **suporte, infraestrutura e sistemas**, além de posiçõ
 
 - **Experiência profissional:** suporte N1/N2, infraestrutura, documentação e análise de evidências digitais.
 - **Projetos demonstráveis:** Python, SQLite, Linux, Git, React, TypeScript, JavaScript, Vite, APIs, análise de dados e automação.
-- **Em desenvolvimento:** FastAPI, Docker, Ollama, GitHub, engenharia de prompts, RAG, avaliação de respostas e integração de modelos.
+- **Em desenvolvimento:** FastAPI, Docker, Ollama, GitHub, engenharia de prompts, RAG, LLMs, agentes de IA, avaliação de respostas e integração de modelos.
 
 ## Projetos em destaque
 
@@ -86,6 +86,8 @@ Projetos de aprendizagem com dados sintéticos e ambientes controlados, desenvol
 - Graduação em **Análise e Desenvolvimento de Sistemas**.
 - Estudos de pós-graduação em **Gestão e Governança de TI**.
 - Formação complementar em fundamentos de IA generativa, engenharia de prompts, computação em nuvem e segurança, com cursos e comprovantes de conclusão DIO registrados no portfólio.
+- **Em andamento:** Bradesco — Agentes de IA do Zero à Prática (DIO, 55 horas) e Inteligência Artificial — Módulo 01 VIP (Curso em Vídeo).
+- **Cursos concluídos no Curso em Vídeo:** HTML5 e CSS3 (módulo 1, 40 horas), Git e GitHub (20 horas) e JavaScript (40 horas).
 
 [Consultar formação, cursos e competências](https://rafaelvsmarques.github.io/#competencias).
 
@@ -93,6 +95,6 @@ Projetos de aprendizagem com dados sintéticos e ambientes controlados, desenvol
 
 I am an IT professional and digital forensics practitioner based in Belo Horizonte, Brazil. My background includes N1/N2 technical support in a judicial environment, infrastructure, system implementation, IT teaching and court-appointed computer forensics.
 
-I build documented learning projects in applied AI, automation and software development using synthetic data. I am seeking IT support, infrastructure and systems roles, as well as junior opportunities in applied AI, automation and development. [Try the Trilha MG demo](https://rafaelvsmarques.github.io/labs/trilha-mg/). Native Portuguese; intermediate English (level 1).
+I build documented learning projects in applied AI, automation and software development using synthetic data. I am seeking IT support, infrastructure and systems roles, as well as junior opportunities in applied AI, automation and development. [Try the Trilha MG demo](https://rafaelvsmarques.github.io/labs/trilha-mg/). Native Portuguese; intermediate English.
 
 **[English portfolio](https://rafaelvsmarques.github.io/en.html)** · **[Digital forensics practice](https://rafaelvsmarques.github.io/forensics.html)** · **[Featured projects](#projetos-em-destaque)** · **[Connect on LinkedIn](https://www.linkedin.com/in/rafaelvsmarques33/)**
