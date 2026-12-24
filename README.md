@@ -1,14 +1,10 @@
-[<img src="https://rafaelvsmarques.github.io/assets/portfolio-cover.webp" width="100%" alt="Ambiente de desenvolvimento de software e tecnologia — capa oficial do portfólio de Rafael Marques" />](https://rafaelvsmarques.github.io/)
+# Rafael Marques
 
-**Tecnologia da informação · Belo Horizonte, MG**
+Desenvolvimento web · Sistemas · IA aplicada
 
-# Rafael Marques — TI, IA e automação
+Belo Horizonte, MG · Brasil
 
-Sistemas · Infraestrutura · Desenvolvimento · Computação forense
-
-`Python` · `APIs REST` · `RAG` · `LLMs` · `Agents` · `Redes`
-
-**[Explorar portfólio](https://rafaelvsmarques.github.io/)** · [English](https://rafaelvsmarques.github.io/en.html) · [LinkedIn](https://www.linkedin.com/in/rafaelvsmarques33/) · [Currículo (PDF)](https://rafaelvsmarques.github.io/assets/Curriculo_Publico_Rafael_Marques.pdf)
+**[Portfólio](https://rafaelvsmarques.github.io/)** · [English](https://rafaelvsmarques.github.io/en.html) · [LinkedIn](https://www.linkedin.com/in/rafaelvsmarques33/) · [Currículo (PDF)](https://rafaelvsmarques.github.io/assets/Curriculo_Publico_Rafael_Marques.pdf)
 
 [Projetos](#projetos-em-destaque) · [Tecnologias](#tecnologias) · [Trajetória](#trajetória-profissional) · [Formação](#formação) · [English summary](#english)
 
@@ -19,6 +15,8 @@ Desenvolvo projetos independentes de IA aplicada, automação e sistemas em Pyth
 ## Projetos em destaque
 
 **[Portfólio interativo](https://rafaelvsmarques.github.io/)** · [Código do site](https://github.com/Rafaelvsmarques/rafaelvsmarques.github.io) — catálogo bilíngue, aplicações web, demonstrações e laboratórios.
+
+**[Estudos de desenvolvimento web](https://github.com/Rafaelvsmarques/web-development-labs)** — sete exercícios independentes em JavaScript, React, Angular, Vue, Tailwind CSS, Django e Django REST Framework. [Trilha técnica de 21 projetos](https://github.com/Rafaelvsmarques/web-development-labs/blob/main/docs/TRILHA_21_PROJETOS.md).
 
 Cinco projetos selecionados para mostrar diferentes áreas técnicas: governança de IA, suporte, infraestrutura, computação forense e desenvolvimento. Os laboratórios usam dados sintéticos e documentação reproduzível; desenvolvimento assistido por IA quando indicado.
 
@@ -49,7 +47,8 @@ Cinco projetos selecionados para mostrar diferentes áreas técnicas: governanç
 ## Tecnologias
 
 - **Backend e dados:** Python, FastAPI, APIs REST, SQLite/SQL.
-- **Web:** JavaScript, TypeScript, React e Vite.
+- **Web:** HTML5, CSS3, JavaScript, TypeScript, React e Vite.
+- **Frameworks em prática acadêmica:** Angular, Vue, Tailwind CSS, Bootstrap, Django e Django REST Framework.
 - **Ferramentas:** Git/GitHub, Linux, testes automatizados e documentação.
 - **Estudos e laboratórios de IA:** RAG, LLMs, agentes de IA, engenharia de prompts, avaliação de respostas e integração de modelos; Docker e Ollama em estudo e laboratório.
 
