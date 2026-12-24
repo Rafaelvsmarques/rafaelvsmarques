@@ -24,19 +24,24 @@ Desenvolvo projetos independentes de IA aplicada, automação e sistemas em Pyth
 
 ## Projetos em destaque
 
-Laboratórios independentes com dados sintéticos, código, documentação e instruções para reprodução. Desenvolvimento assistido por IA; não são sistemas em produção nem evidências de casos judiciais reais.
+**[Acesse o portfólio interativo](https://rafaelvsmarques.github.io/)** · [Código do site](https://github.com/Rafaelvsmarques/rafaelvsmarques.github.io) — catálogo bilíngue, aplicações web, demonstrações e laboratórios.
+
+Cinco projetos complementares, selecionados por área técnica. São laboratórios independentes com dados sintéticos e documentação reproduzível; desenvolvimento assistido por IA quando indicado.
 
 | Repositório | O que o código demonstra |
 | --- | --- |
 | [Trilha MG](https://github.com/Rafaelvsmarques/trilha-mg) · [Demo online](https://rafaelvsmarques.github.io/labs/trilha-mg/) | Governança de IA, revisão humana, rastreabilidade e orçamento. |
 | [SupportOps AI](https://github.com/Rafaelvsmarques/supportops-ai) | Triagem de chamados, SLA e orientação baseada em documentação. |
-| [API Incident Lab](https://github.com/Rafaelvsmarques/api-incident-lab) · [Testes de navegador](https://github.com/Rafaelvsmarques/api-incident-lab/actions/runs/51624297812) | Diagnóstico de APIs, retentativas e evidências técnicas. |
+| [InfraWatch](https://github.com/Rafaelvsmarques/infrawatch) | Monitoramento de serviços, incidentes, conectividade TCP local e exposição de métricas. |
 | [Evidence Ledger](https://github.com/Rafaelvsmarques/evidence-ledger) | Integridade de arquivos fictícios, SHA-256 e registro da cadeia de custódia. |
-| [Retrieval Eval Bench](https://github.com/Rafaelvsmarques/retrieval-eval-bench) | Avaliação de rankings de recuperação e referências em casos sintéticos. |
-| [Agent Guardrails](https://github.com/Rafaelvsmarques/agent-guardrails) · [CI aprovada](https://github.com/Rafaelvsmarques/agent-guardrails/actions/runs/51615559936) | Autorização e revisão humana de ações simuladas. |
+| [CRUD PHP/MySQL](https://github.com/Rafaelvsmarques/CRUDemPHPeMysql) · [CI](https://github.com/Rafaelvsmarques/CRUDemPHPeMysql/actions/runs/51624655366) | Projeto legado iniciado em 2025, modernizado posteriormente com validação, consultas parametrizadas e testes. |
 
 <details>
 <summary>Outros projetos e laboratórios interativos</summary>
+
+- **[API Incident Lab](https://github.com/Rafaelvsmarques/api-incident-lab)** — diagnóstico de APIs, retentativas e evidências técnicas; [testes de navegador](https://github.com/Rafaelvsmarques/api-incident-lab/actions/runs/51624297812).
+- **[Retrieval Eval Bench](https://github.com/Rafaelvsmarques/retrieval-eval-bench)** — avaliação de rankings e referências em recuperação de informações.
+- **[Agent Guardrails](https://github.com/Rafaelvsmarques/agent-guardrails)** — autorização e revisão humana de ações simuladas; [CI aprovada](https://github.com/Rafaelvsmarques/agent-guardrails/actions/runs/51615559936).
 
 - [SpecPilot AI](https://github.com/Rafaelvsmarques/specpilot-ai) — revisão de requisitos, aprendizado supervisionado e ferramentas controladas em Python.
 - [Model Router Lab](https://rafaelvsmarques.github.io/labs/model-router-lab/) — seleção determinística de modelos simulados.
