@@ -1,11 +1,7 @@
-<img src="branding/ai-systems.svg" width="100%" alt="Rafael Marques — RAG, LLMs, Python e agentes de IA — Belo Horizonte, Minas Gerais" />
+<img src="branding/ai-systems.svg" width="100%" alt="Rafael Marques — sistemas, redes, APIs, perícia digital, Python, RAG, LLMs e agentes de IA — Belo Horizonte, Minas Gerais" />
 
-<p align="center">
-  <img src="https://rafaelvsmarques.github.io/assets/rafael.webp" width="128" height="128" alt="Fotografia real de Rafael Marques" />
-</p>
-
-<h2 align="center">Python · IA aplicada · Sistemas e automação</h2>
-<p align="center">APIs · Infraestrutura · Perícia digital · Belo Horizonte, MG</p>
+<h2 align="center">Sistemas · Infraestrutura · Desenvolvimento e IA aplicada</h2>
+<p align="center">Python · APIs REST · Redes · Perícia digital</p>
 
 <p align="center">
   <a href="https://rafaelvsmarques.github.io/"><img src="branding/links/portfolio-pt.svg" width="132" height="36" alt="Portfólio em português" /></a>
