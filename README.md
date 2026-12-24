@@ -16,21 +16,27 @@ Desenvolvo projetos independentes de IA aplicada, automação e sistemas em Pyth
 
 **[Portfólio interativo](https://rafaelvsmarques.github.io/)** · [Código do site](https://github.com/Rafaelvsmarques/rafaelvsmarques.github.io) — catálogo bilíngue, aplicações web, demonstrações e laboratórios.
 
-**[Estudos de desenvolvimento web](https://github.com/Rafaelvsmarques/web-development-labs)** — sete exercícios independentes em JavaScript, React, Angular, Vue, Tailwind CSS, Django e Django REST Framework. [Trilha técnica de 21 projetos](https://github.com/Rafaelvsmarques/web-development-labs/blob/main/docs/TRILHA_21_PROJETOS.md).
+Quatro trabalhos recentes e dois estudos históricos demonstram diferentes áreas técnicas e a evolução do código. Os laboratórios usam dados sintéticos; assistência de IA identificada quando aplicável.
 
-Cinco projetos selecionados para mostrar diferentes áreas técnicas: governança de IA, suporte, infraestrutura, computação forense e desenvolvimento. Os laboratórios usam dados sintéticos e documentação reproduzível; desenvolvimento assistido por IA quando indicado.
+| Repositório | PT · O que demonstra | EN · What it demonstrates |
+| --- | --- | --- |
+| [Trilha MG](https://github.com/Rafaelvsmarques/trilha-mg) · [Demo](https://rafaelvsmarques.github.io/labs/trilha-mg/) | Governança de IA, revisão humana e rastreabilidade. | AI governance, human review and traceability. |
+| [Web Development Labs](https://github.com/Rafaelvsmarques/web-development-labs) | Sete laboratórios: JS, React, Angular, Vue, Tailwind e Django. | Seven frontend and backend learning labs. |
+| [Evidence Ledger](https://github.com/Rafaelvsmarques/evidence-ledger) | Integridade e cadeia de custódia simulada. | Integrity and simulated chain of custody. |
+| [InfraWatch](https://github.com/Rafaelvsmarques/infrawatch) | Monitoramento local, incidentes e métricas. | Local monitoring, incidents and metrics. |
+| [JavaScript — 2024](https://github.com/Rafaelvsmarques/Javascrpit) | Exercícios históricos preservados; laboratório Service Desk acrescentado. | Preserved exercises; Service Desk lab added later. |
+| [CRUD PHP/MySQL — 2025](https://github.com/Rafaelvsmarques/CRUDemPHPeMysql) | Legado modernizado: validação, SQL parametrizado e testes. | Modernized legacy CRUD with validation, parameterized SQL and tests. |
 
-| Repositório | O que o código demonstra |
-| --- | --- |
-| [Trilha MG](https://github.com/Rafaelvsmarques/trilha-mg) · [Demo online](https://rafaelvsmarques.github.io/labs/trilha-mg/) | Governança de IA, revisão humana, rastreabilidade e orçamento. |
-| [SupportOps AI](https://github.com/Rafaelvsmarques/supportops-ai) | Triagem de chamados, SLA e orientação baseada em documentação. |
-| [InfraWatch](https://github.com/Rafaelvsmarques/infrawatch) | Monitoramento de serviços, incidentes, conectividade TCP local e exposição de métricas. |
-| [Evidence Ledger](https://github.com/Rafaelvsmarques/evidence-ledger) | Integridade de arquivos fictícios, SHA-256 e registro da cadeia de custódia. |
-| [CRUD PHP/MySQL](https://github.com/Rafaelvsmarques/CRUDemPHPeMysql) · [CI](https://github.com/Rafaelvsmarques/CRUDemPHPeMysql/actions/runs/51624655366) | Projeto legado iniciado em 2025, modernizado posteriormente com validação, consultas parametrizadas e testes. |
+[Trilha técnica de 21 projetos](https://github.com/Rafaelvsmarques/web-development-labs/blob/main/docs/TRILHA_21_PROJETOS.md) · [Escopo do projeto integrador](https://github.com/Rafaelvsmarques/web-development-labs/blob/main/docs/PROJETO_INTEGRADOR.md)
+
+Parte dos meus estudos acadêmicos de ADS foi preservada originalmente em ambientes como Replit e posteriormente publicada no GitHub. As datas dos commits registram a publicação, não necessariamente a realização da atividade. Os forks mantêm seus créditos originais.
+
+Some ADS coursework was originally stored on platforms such as Replit and later published on GitHub. Commit dates record publication, not necessarily the original exercise date. Forks retain original attribution.
 
 <details>
 <summary>Outros projetos e laboratórios interativos</summary>
 
+- **[SupportOps AI](https://github.com/Rafaelvsmarques/supportops-ai)** — triagem de chamados, SLA e orientação baseada em documentação / ticket triage, SLA and reference-based guidance.
 - **[API Incident Lab](https://github.com/Rafaelvsmarques/api-incident-lab)** — diagnóstico de APIs, retentativas e evidências técnicas; [testes de navegador](https://github.com/Rafaelvsmarques/api-incident-lab/actions/runs/51624297812).
 - **[Retrieval Eval Bench](https://github.com/Rafaelvsmarques/retrieval-eval-bench)** — avaliação de rankings e referências em recuperação de informações.
 - **[Agent Guardrails](https://github.com/Rafaelvsmarques/agent-guardrails)** — autorização e revisão humana de ações simuladas; [CI aprovada](https://github.com/Rafaelvsmarques/agent-guardrails/actions/runs/51615559936).
