@@ -31,23 +31,14 @@ Busco oportunidades em **suporte, infraestrutura e sistemas**, além de posiçõ
 
 ## Trajetória profissional
 
-- ⚖️ **Perícia judicial em informática** — atuação na Justiça do Trabalho e Estadual, com análise de sistemas, registros e arquivos digitais; integridade, metadados, cadeia de custódia, laudos e respostas a quesitos. Diligências e análise remota conforme o escopo.
-- 🖥️ **Suporte e infraestrutura** — experiência N1/N2 na Ilha Service, em ambiente do TRF6 (PJe, eproc, SEI), e com redes na UPNET.
-- ⚙️ **Consultoria e implantação** — experiência em implantação de sistemas, suporte e documentação técnica.
-- 🎓 **Docência em informática** — atuação como instrutor no Grau Técnico.
+- **Perícia judicial em informática** — atuação na Justiça do Trabalho e Estadual, com análise de sistemas, registros e arquivos digitais; integridade, metadados, cadeia de custódia, laudos e respostas a quesitos. Diligências e análise remota conforme o escopo.
+- **Suporte e infraestrutura** — experiência N1/N2 na Ilha Service, em ambiente do TRF6 (PJe, eproc, SEI), e com redes na UPNET.
+- **Consultoria e implantação** — experiência em implantação de sistemas, suporte e documentação técnica.
+- **Docência em informática** — atuação como instrutor no Grau Técnico.
 
 **[Conheça minha atuação em perícia judicial e computação forense](https://rafaelvsmarques.github.io/forense.html)**
 
 ## Tecnologias
-
-<p>
-  <img src="branding/tech/python.svg" width="132" height="36" alt="Python" />
-  <img src="branding/tech/sqlite.svg" width="132" height="36" alt="SQLite" />
-  <img src="branding/tech/linux.svg" width="132" height="36" alt="Linux" />
-  <img src="branding/tech/git.svg" width="132" height="36" alt="Git" />
-  <img src="branding/tech/react.svg" width="132" height="36" alt="React" />
-  <img src="branding/tech/fastapi.svg" width="132" height="36" alt="FastAPI" />
-</p>
 
 - **Experiência profissional:** suporte N1/N2, infraestrutura e redes, sistemas, documentação e análise de evidências digitais.
 - **Projetos demonstráveis:** Python, SQLite, Git/GitHub, Linux, React, TypeScript, JavaScript, Vite, APIs REST, FastAPI, análise de dados e automação.
@@ -57,20 +48,20 @@ Busco oportunidades em **suporte, infraestrutura e sistemas**, além de posiçõ
 
 Projetos de aprendizagem com dados sintéticos e ambientes controlados, desenvolvidos com assistência de IA e limitações documentadas. Não representam sistemas em produção nem casos judiciais reais.
 
-### 🤖 IA aplicada e automação
+### IA aplicada e automação
 
 - **[Trilha MG](https://github.com/Rafaelvsmarques/trilha-mg)** — atendimento público ilustrativo, avaliação de IA, rastreabilidade e revisão humana.
 - **[Retrieval Eval Bench](https://github.com/Rafaelvsmarques/retrieval-eval-bench)** — avaliação de rankings de recuperação e referências em casos sintéticos.
 - **[Agent Guardrails](https://github.com/Rafaelvsmarques/agent-guardrails)** — limites de autorização e revisão humana de ações simuladas. [CI aprovada](https://github.com/Rafaelvsmarques/agent-guardrails/actions/runs/51615559936).
 - **[SpecPilot AI](https://github.com/Rafaelvsmarques/specpilot-ai)** — revisão de requisitos, aprendizado supervisionado e ferramentas controladas em Python.
 
-### 🛡️ Suporte, infraestrutura e perícia digital
+### Suporte, infraestrutura e perícia digital
 
 - **[SupportOps AI](https://github.com/Rafaelvsmarques/supportops-ai)** — triagem de chamados e respostas fundamentadas em documentação.
 - **[API Incident Lab](https://github.com/Rafaelvsmarques/api-incident-lab)** — diagnóstico de incidentes de integração, retentativas e registros de evidência técnica. [Testes de navegador aprovados](https://github.com/Rafaelvsmarques/api-incident-lab/actions/runs/51624297812).
 - **[Evidence Ledger](https://github.com/Rafaelvsmarques/evidence-ledger)** — integridade de arquivos fictícios e registro de cadeia de custódia.
 
-### 🧪 Laboratórios interativos
+### Laboratórios interativos
 
 - **[Model Router Lab](https://rafaelvsmarques.github.io/labs/model-router-lab/)** — seleção determinística de modelos simulados.
 - **[Prompt Contract Lab](https://rafaelvsmarques.github.io/labs/prompt-contract-lab/)** — validação de respostas e fontes autorizadas.
@@ -80,13 +71,20 @@ Projetos de aprendizagem com dados sintéticos e ambientes controlados, desenvol
 
 ## Formação
 
-- Graduação em **Análise e Desenvolvimento de Sistemas**.
-- Estudos de pós-graduação em **Gestão e Governança de TI**.
-- Formação complementar em fundamentos de IA generativa, engenharia de prompts, computação em nuvem e segurança, com cursos e comprovantes de conclusão DIO registrados no portfólio.
-- **Em andamento:** Bradesco — Agentes de IA do Zero à Prática (DIO, 55 horas) e Inteligência Artificial — Módulo 01 VIP (Curso em Vídeo).
-- **Cursos concluídos no Curso em Vídeo:** HTML5 e CSS3 (módulo 1, 40 horas), Git e GitHub (20 horas) e JavaScript (40 horas).
+- **Análise e Desenvolvimento de Sistemas** — graduação.
+- **Gestão e Governança de TI** — estudos de pós-graduação.
+- **Desenvolvimento profissional contínuo:** IA generativa, agentes de IA, engenharia de prompts, computação em nuvem, segurança e desenvolvimento web. Formação complementar em andamento pela DIO (Bradesco) e Curso em Vídeo.
 
-[Consultar formação, cursos e competências](https://rafaelvsmarques.github.io/#competencias).
+<details>
+<summary>Formação complementar e cursos</summary>
+
+- Em andamento: Bradesco — Agentes de IA do Zero à Prática (DIO, 55 horas); Inteligência Artificial — Módulo 01 VIP (Curso em Vídeo).
+- Concluídos no Curso em Vídeo: HTML5 e CSS3 (módulo 1, 40 horas), Git e GitHub (20 horas), JavaScript (40 horas).
+- Cursos e comprovantes de conclusão DIO disponíveis no portfólio.
+
+</details>
+
+[Formação, cursos e competências no portfólio](https://rafaelvsmarques.github.io/#competencias).
 
 ## English
 
