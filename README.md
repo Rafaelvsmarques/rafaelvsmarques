@@ -26,18 +26,23 @@
 
 ## Perfil profissional
 
-Profissional de TI formado em **Análise e Desenvolvimento de Sistemas**, com experiência em suporte N1/N2, infraestrutura, implantação de sistemas e perícia judicial em informática. Minha atuação combina diagnóstico técnico, atendimento ao usuário, documentação, análise de evidências digitais e resolução de incidentes.
+Minha trajetória em tecnologia começou em 2014, com manutenção de computadores, redes e suporte a usuários de plataformas digitais. A partir dessa base, evoluí para infraestrutura, telecomunicações, consultoria, implantação e sustentação de sistemas, chegando a ambientes institucionais e judiciais.
 
-Desenvolvo projetos independentes de IA aplicada e automação, com foco em governança, avaliação de recuperação de informações (RAG), integração de APIs e revisão humana. Uso dados sintéticos, testes reproduzíveis e limitações explícitas.
+Sou formado em **Análise e Desenvolvimento de Sistemas**, com experiência em suporte N1/N2, investigação técnica, atendimento ao usuário e documentação. A atuação como perito judicial em informática e instrutor de TI ampliou minha capacidade de analisar problemas complexos, preservar evidências e comunicar resultados técnicos com clareza.
+
+Minha experiência anterior em vendas, marketing digital e inteligência comercial agrega visão de negócio, relacionamento com clientes, análise de indicadores e gestão de equipes independentes. Hoje, conecto essas competências ao desenvolvimento de soluções de IA aplicada, automação, governança e integração de sistemas, por meio de projetos independentes e estudos contínuos.
 
 **Interesses profissionais:** suporte, infraestrutura, sistemas, governança de TI, computação forense, desenvolvimento e IA aplicada. Disponível para oportunidades presenciais, híbridas e remotas.
 
 ## Trajetória profissional
 
-- **Suporte e infraestrutura** — experiência N1/N2 na Ilha Service, em ambiente do TRF6 (PJe, eproc, SEI), e com redes na UPNET.
-- **Perícia judicial em informática** — atuação na Justiça do Trabalho e Estadual, com análise de sistemas, registros e arquivos digitais; integridade, metadados, cadeia de custódia, laudos e respostas a quesitos. Diligências e análise remota conforme o escopo.
-- **Consultoria e implantação** — experiência em implantação de sistemas, suporte e documentação técnica.
-- **Docência em informática** — atuação como instrutor no Grau Técnico.
+- **Perícia judicial em informática | desde 2026** — atuação na Justiça do Trabalho e Estadual, análise de sistemas e evidências digitais, aquisição forense quando aplicável, integridade, metadados, cadeia de custódia, diligências, elaboração de laudos e respostas a quesitos.
+- **Grau Técnico | 2026** — instrutor de informática; planejamento de conteúdos, orientação de alunos e aplicação prática de conhecimentos técnicos em ensino profissionalizante.
+- **Ilha Service — TRF6 | 2025–2026** — atuação temporária como analista de suporte N1/N2 em ambiente judicial, com PJe, eproc e SEI, Service Desk, diagnóstico e resolução de incidentes, acompanhamento de chamados, SLA, orientação e documentação técnica.
+- **Consultoria independente em TI | 2023–2025** — atendimento técnico e Field Service, redes TCP/IP, implantação e parametrização de sistemas, validações, treinamento de usuários, documentação e automação de rotinas conforme o escopo dos serviços prestados. Participação em projetos de interfaces web e integração de sistemas, incluindo I Travel Coin (2025), com React, Node.js e APIs.
+- **UPNET Telecom | 2023** — ingresso como auxiliar de suporte técnico e promoção a analista de suporte técnico I. Atuação em conectividade, infraestrutura, diagnóstico de hardware e software, redes e continuidade dos serviços.
+- **Inteligência comercial e marketing digital | 2017–2018 e 2020–2023** — consultoria comercial independente na Jeunesse e Maravilhas da Terra, relacionamento com clientes, organização de leads, análise de desempenho e indicadores com Excel e Power BI, planejamento e orientação de redes comerciais.
+- **Elex (2014–2017) e formação prática na Microlins (2014–2015)** — suporte remoto a usuários de plataformas digitais, acompanhamento de tickets e triagem de ocorrências na Elex; base prática em manutenção, sistemas operacionais, hardware e redes pela Cooperativa de Alunos da Microlins.
 
 **[Conheça minha atuação em perícia judicial e computação forense](https://rafaelvsmarques.github.io/forense.html)**
 
@@ -91,7 +96,7 @@ Portfólio independente de engenharia aplicada, com dados sintéticos, desenvolv
 
 ## English
 
-I am an IT professional and digital forensics practitioner based in Belo Horizonte, Brazil. My background includes N1/N2 technical support in a judicial environment, infrastructure, system implementation, IT teaching and court-appointed computer forensics.
+I am an IT professional and digital forensics practitioner based in Belo Horizonte, Brazil. My technical journey began in 2014 with computer maintenance, networking and digital-platform support. I later progressed through telecommunications, independent IT consulting, system implementation, N1/N2 support in a judicial environment, IT teaching and court-appointed computer forensics. Earlier experience in commercial consulting, digital marketing and data analysis adds business and customer-focused perspectives to my technical work.
 
 I develop independent, documented learning projects in applied AI, automation and software engineering using synthetic data and reproducible tests. I am open to on-site, hybrid and remote opportunities in IT support, infrastructure, systems, IT governance, digital forensics, software development and applied AI. [Try the Trilha MG demo](https://rafaelvsmarques.github.io/labs/trilha-mg/). Native Portuguese; intermediate English.
 
