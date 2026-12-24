@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 236" width="1200" height="236" role="img" aria-labelledby="title desc">
+  <title id="title">Rafael Marques — RAG, LLMs, Python, Agents</title>
+  <desc id="desc">Banner de identidade técnica com arquitetura conceitual de recuperação, geração e ferramentas de agentes e silhueta de montanhas.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2=".8">
+      <stop stop-color="#0b1624"/>
+      <stop offset=".57" stop-color="#12283a"/>
+      <stop offset="1" stop-color="#183d49"/>
+    </linearGradient>
+    <pattern id="grid" width="34" height="34" patternUnits="userSpaceOnUse">
+      <path d="M34 0H0V34" fill="none" stroke="#80b7c9" stroke-opacity=".10" stroke-width="1"/>
+    </pattern>
+    <clipPath id="frame"><rect width="1200" height="236" rx="19"/></clipPath>
+    <marker id="arrow" markerWidth="7" markerHeight="7" refX="5" refY="3.5" orient="auto"><path d="M0 0L6 3.5L0 7" fill="none" stroke="#8ed9d2" stroke-width="1.2"/></marker>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="1200" height="236" fill="url(#bg)"/>
+    <path d="M575 0H1200V236H575Z" fill="url(#grid)"/>
+    <path d="M0 236V222L146 215 234 223 341 211 442 225 574 207 688 178 731 190 806 153 840 166 877 163 946 184 991 173 1042 190 1121 156 1200 140V236Z" fill="#153e46" opacity=".74"/>
+    <path d="M0 228L145 222 234 230 342 218 441 232 572 216 688 186 731 198 806 161 840 174 877 171 946 192 991 181 1042 198 1121 164 1200 148" fill="none" stroke="#5cb5ac" stroke-opacity=".44" stroke-width="1.4"/>
+    <path d="M0 225L193 236 350 225 480 236 660 221 769 209 869 229 1005 208 1110 220 1200 197V236H0Z" fill="#0a202c" opacity=".92"/>
+    <path d="M590 33V179" stroke="#77a5b5" stroke-opacity=".22" stroke-width="1"/>
+    <g font-family="DejaVu Sans,Arial,sans-serif">
+      <text x="52" y="91" fill="#f2f7fa" font-size="58" font-weight="700" letter-spacing="-1.8">Rafael Marques</text>
+      <text x="55" y="128" fill="#bce3df" font-size="25" font-weight="500" font-family="DejaVu Sans Mono,Consolas,monospace">RAG · LLMs · Python · Agents</text>
+      <text x="55" y="165" fill="#9cbbc6" font-size="18" letter-spacing=".7">Applied AI · Systems · Automation</text>
+      <text x="55" y="194" fill="#86a9b7" font-size="14">Belo Horizonte, Minas Gerais · Brazil</text>
+    </g>
+    <g stroke="#8ed9d2" stroke-width="1.5" fill="none" opacity=".86" marker-end="url(#arrow)">
+      <path d="M749 69H775"/>
+      <path d="M934 69H961"/>
+      <path d="M1018 91V116H885V128"/>
+      <path d="M931 149H961"/>
+    </g>
+    <g font-family="DejaVu Sans Mono,Consolas,monospace" font-size="14" fill="#c8e5e7" text-anchor="middle">
+      <rect x="630" y="47" width="119" height="44" rx="6" fill="#142b3c" stroke="#446f80"/>
+      <text x="689.5" y="74">DOCS</text>
+      <rect x="780" y="47" width="154" height="44" rx="6" fill="#1c3848" stroke="#649aab"/>
+      <text x="857" y="74">RETRIEVAL</text>
+      <rect x="966" y="47" width="104" height="44" rx="6" fill="#20454d" stroke="#80bfb5"/>
+      <text x="1018" y="74">LLM</text>
+      <rect x="819" y="128" width="112" height="42" rx="6" fill="#1c3848" stroke="#649aab"/>
+      <text x="875" y="154">AGENT</text>
+      <rect x="966" y="128" width="104" height="42" rx="6" fill="#142b3c" stroke="#446f80"/>
+      <text x="1018" y="154">TOOLS</text>
+    </g>
+    <g fill="#96c5ce" font-size="11" font-family="DejaVu Sans Mono,Consolas,monospace" letter-spacing=".7">
+      <text x="630" y="32">RAG / MODEL CONTEXT</text>
+      <text x="630" y="199">RETRIEVAL · EVALUATION · HUMAN REVIEW</text>
+    </g>
+    <rect x=".5" y=".5" width="1199" height="235" rx="18.5" fill="none" stroke="#416779" stroke-opacity=".65"/>
+  </g>
+</svg>
